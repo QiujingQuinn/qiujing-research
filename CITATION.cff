@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the individual article when using a specific work. This metadata describes the research collection."
+title: "秋鲸研究文库 | Qiujing Research"
+authors:
+  - family-names: "秋鲸 Quinn"
+    name-particle: ""
+url: "https://github.com/QiujingQuinn/qiujing-research"
