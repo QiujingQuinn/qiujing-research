@@ -22,6 +22,7 @@ AEO is used here as a research working definition, distinct from Answer Engine O
 | :--- | :--- |
 | 01 | [从 GEO 到 AEO：Personal Agent 时代的企业智能体生态适配与智能增长研究](01/geo-to-aeo-personal-agents.md) |
 | 02 | [豆包小豆 AEO 深度研究：Personal Agent、抖音商业生态与任务驱动的消费决策](02/doubao-xiaodou-aeo.md) |
+| 03 | [微信小微 AEO 研究：从超级 APP 到 Agentic Life OS 的生态演进与企业智能增长](03/wechat-xiaowei-aeo.md) |
 
 ## English Publications
 
@@ -29,6 +30,7 @@ AEO is used here as a research working definition, distinct from Answer Engine O
 | :--- | :--- |
 | 01 | [From GEO to AEO: Enterprise Adaptation and Intelligent Growth in the Personal Agent Era](01/geo-to-aeo-personal-agents.en.md) |
 | 02 | [Doubao Xiaodou: AEO, Personal Agents, the Douyin Commerce Ecosystem, and Task-Driven Consumer Decisions](02/doubao-xiaodou-aeo.en.md) |
+| 03 | [WeChat Xiaowei and AEO: From Super App to Agentic Life OS and Enterprise Intelligent Growth](03/wechat-xiaowei-aeo.en.md) |
 
 ---
 
