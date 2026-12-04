@@ -78,7 +78,26 @@ Several recent works are preprints. Their datasets, engines, evaluation definiti
 
 ### 3.1 Generative search is not one ranking system
 
-![Generative search retrieval, context, citation and recommendation flow](./assets/search-architecture.en.svg)
+```mermaid
+graph TD
+    A["User query"] --> B["Intent detection"]
+    B --> C["Query rewrite"]
+    B --> D["Prior knowledge"]
+    B --> E["User context"]
+    C --> F["Retrieval"]
+    F --> G["Reranking"]
+    G --> H["Context build"]
+    H --> I["Answer and options"]
+    D --> I
+    E --> I
+    I --> J["Citation attribution"]
+    H --> J
+    I --> K["Entity display"]
+    I --> L["Recommendation"]
+    J --> M["Final response"]
+    K --> M
+    L --> M
+```
 
 This is an abstract research model, not a verified architecture of any particular platform. Retrieval, generation, attribution, and tools may interleave. Google's official guide describes query fan-out for AI search features [11]. A Southeast Asian ERP procurement question might require searches for available products, platform integrations, inventory synchronization, costs, support, and suitability for small businesses. Citation for a single subquestion is not evidence of overall procurement suitability.
 
@@ -160,7 +179,18 @@ Study [8] covers four platforms, eight Web/App interfaces, 614 queries and three
 
 Study [9] analyzes 158,099 answers and 468,037 citations in two commercial markets. Its within-site comparisons highlight semantic fit of titles and paragraphs; across-site associations for FAQ and structured data do not necessarily persist within sites. Controlled experiments also examine brand names and product ordering.
 
-![Multiple information pathways for candidate construction and decision-making](./assets/candidate-pathways.en.svg)
+```mermaid
+graph TD
+    A["User need"] --> B["Candidate build"]
+    C["Prior knowledge"] --> B
+    D["Web evidence"] --> B
+    E["Native product data"] --> B
+    F["Memory and context"] --> B
+    G["Authorized tools"] --> B
+    B --> H["Entity selection"]
+    H --> I["Constraint check"]
+    I --> J["Recommend or exclude"]
+```
 
 These are possible information paths, not a claim that every engine exposes or uses all of them.
 
@@ -192,7 +222,22 @@ Negative, neutral and conditional statements must remain distinct.
 
 A is an evidence-support proxy rather than causal absorption. R records expressed stance even if it is factually mistaken; grounded quality is measured separately. Native cards and ads require separate fields rather than being counted automatically as textual recommendations.
 
-![Relationships between citations, evidence, mentions, recommendations and action](./assets/camr-event-model.en.svg)
+```mermaid
+graph TD
+    A["Discovery"] --> B["Retrieval"]
+    B --> C["Visible citation"]
+    B --> D["Claims and evidence"]
+    C -. Audit mapping .-> D
+    D --> E["Mention"]
+    D --> F["Recommendation"]
+    G["Prior knowledge and data"] --> E
+    G --> F
+    H["User context"] --> F
+    F --> I["Action"]
+    I --> J["Conversion"]
+    C --> K["Source visit"]
+    K --> J
+```
 
 Arrows show possible paths, not established causal relationships. A citation visit can create value without a recommendation, and recommendations need not have an enterprise citation.
 
@@ -261,7 +306,22 @@ Q4 does not necessarily imply erroneous recommendation or use of other sources. 
 
 For a fictional X100 device answer, separate claims for brand ownership, offline deployment, suitability for food packaging, a 30-day delivery schedule, and nationwide support. Each may require a different source, scope and timestamp.
 
-![Claim extraction, evidence mapping and recommendation audit](./assets/claim-evidence-audit.en.svg)
+```mermaid
+graph TD
+    A["AI answer"] --> B["Claim extraction"]
+    B --> C1["Claim 001"]
+    B --> C2["Claim 002"]
+    B --> C3["Claim 003"]
+    C1 --> D1["Evidence A"]
+    C2 --> D2["Evidence B"]
+    C3 --> D2
+    C3 --> D3["Evidence C"]
+    D1 --> E["Source and claim check"]
+    D2 --> E
+    D3 --> E
+    E --> F["Entity and time check"]
+    F --> G["Reason audit"]
+```
 
 ### 6.3 Support labels
 
@@ -534,7 +594,26 @@ Use two independent annotators and third-party adjudication for identity, claim 
 
 ### 10.1 Data architecture
 
-![Audit architecture from query registry and sampling to CAMR metrics and content optimization](./assets/data-architecture.en.svg)
+```mermaid
+graph TD
+    A["Query registry"] --> B["Test scheduler"]
+    B --> C["Platform adapters"]
+    C --> D["Response archive"]
+    D --> E["Citation parser"]
+    D --> F["Entity extraction"]
+    D --> G["Claim extraction"]
+    E --> H["Source fetch"]
+    H --> I["Source snapshot"]
+    F --> J["Evidence mapping"]
+    G --> J
+    I --> J
+    J --> K["Human annotation"]
+    K --> L["Recommendation audit"]
+    L --> M["CAMR metrics"]
+    M --> N["Diagnostic report"]
+    N --> O["Content updates"]
+    O --> B
+```
 
 Use official APIs, permitted exports or manual sampling. Do not assume access to undisclosed rankings or retrieval logs. Respect access and data-use conditions.
 
@@ -773,7 +852,18 @@ Decision-ready content is proposed here as content containing identifiable entit
 
 A generic machine-vision explanation may educate. A fictional X100 statement linking offline deployment to food-packaging inspection, speed, material, lighting, and documented verification conditions may support a concrete decision. This is not proof that a rewrite improves RR.
 
-![Brand and product attributes, evidence and user-need matching](./assets/entity-knowledge.en.svg)
+```mermaid
+graph TD
+    A["Brand entity"] --> B["Product entity"]
+    B --> C["Product attributes"]
+    C --> D["Use case"]
+    C --> E["Constraints"]
+    B --> F["Technical evidence"]
+    D --> G["Need matching"]
+    E --> G
+    F --> G
+    G --> H["Decision support"]
+```
 
 A decision question asks which ERP fits a particular business, which equipment meets a production constraint, or which cloud configuration fits a budget. A definition alone cannot supply the relevant comparison information. A useful FAQ answers a concrete product and use-case question with conditions and evidence. FAQ, schema, summary boxes and headings are organization tools, not commands for AI recommendation; Google's official guidance says there is no special AI schema requirement [11].
 
@@ -833,7 +923,15 @@ Local services require branch identity, location, availability and booking data;
 
 ## 14. Commercial evaluation: citation, decision and action assets
 
-![Relationships among citation, decision and action assets](./assets/commercial-assets.en.svg)
+```mermaid
+graph TD
+    A["Citation assets"] --> B["Discovery and evidence"]
+    C["Decision assets"] --> D["Match and compare"]
+    E["Action assets"] --> F["Orders and fulfillment"]
+    B -. Possible support .-> D
+    D -. Possible support .-> F
+    B -. Source visit .-> F
+```
 
 | Asset | Question | Measures |
 |---|---|---|
@@ -869,7 +967,22 @@ A context-aware abstraction adds user context u, time/task environment t, and av
 
 These are statistical representations of research objects, not disclosed recommendation algorithms.
 
-![Personal agent context, candidate selection, recommendation and authorized action](./assets/agent-decision-flow.en.svg)
+```mermaid
+graph TD
+    A["Needs and preferences"] --> B["Personal agent"]
+    C["Enterprise evidence"] --> B
+    D["Product/service catalog"] --> B
+    E["Live conditions"] --> B
+    B --> F["Task planning"]
+    F --> G["Candidate selection"]
+    G --> H["Verify and compare"]
+    H --> I["Recommendation"]
+    I --> J["Consent and risk"]
+    J --> K["Tool call or action"]
+    K --> L["Trade and fulfillment"]
+    L --> M["Feedback"]
+    M --> B
+```
 
 This is a possible process for an appropriately authorized agent, not proof that all platforms support end-to-end execution. Citations remain important for transparency, but may not be the sole visible expression of enterprise decision participation. Enterprises need accurate and accessible knowledge and commercial capabilities that can be verified, compared, and invoked with authorization.
 
@@ -921,9 +1034,7 @@ Online source recheck: December 4, 2026.
 
 ## About the author
 
-**Quinn (秋鲸) | Brand strategy and intelligent growth researcher, brand consultant and growth practitioner.**
-
-Research interests include GEO, generative information retrieval, enterprise knowledge engineering, brand entity governance, personal agents and agentic commerce. Drawing on brand strategy consulting, enterprise growth and GEO engineering practice, Quinn studies how generative AI reshapes information distribution, brand recognition and commercial decisions, with a focus on the path from information visibility and brand participation in decisions to agent-mediated commercial action.
+Quinn (秋鲸) is a researcher in generative AI and intelligent commerce, with a long-standing interest in artificial intelligence, agent ecosystems, brand strategy, and intelligent growth.
 
 GitHub: [QiujingQuinn](https://github.com/QiujingQuinn)
 
