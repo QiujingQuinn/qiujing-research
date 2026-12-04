@@ -121,6 +121,12 @@ When citing research from this repository, please include the author's name, art
 
 **Repository | 研究文库：** Qiujing Research
 
+[标准引用元数据 | Citation metadata](CITATION.cff)
+
+此配置引用整个文库；引用具体文章时请使用该文章的信息，不以文库更新日期代替文章发表日期。
+
+This metadata cites the collection. For an individual article, use its own title, date, and URL.
+
 ---
 
 ## About the Author | 关于作者
@@ -133,6 +139,8 @@ When citing research from this repository, please include the author's name, art
 ---
 
 ## Copyright | 著作权声明
+
+[完整版权声明 | Full copyright notice](COPYRIGHT.md)
 
 Copyright © 2026 Quinn (秋鲸). All Rights Reserved.
 
