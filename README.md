@@ -36,73 +36,66 @@ This repository publishes original research articles, technical analyses, indust
 
 ---
 
+
 ## Publications | 研究文章索引
 
-### 01. GEO Research
+### 01. GEO Research | 生成式引擎优化
 
-生成式引擎优化研究
+#### [企业 GEO 工程化实践 | Enterprise GEO Engineering Practice](GEO/engineering-practice/)
 
-- AI搜索与生成式引擎机制
-- Citation Selection & Citation Absorption
-- Entity Resolution & Identity Layer
-- Entity Governance
-- Knowledge Engineering
-- GEO Measurement & Evaluation
+面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理及监测评估。
 
-### 02. AEO Research
+An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, and evaluation frameworks.
 
-智能体生态优化研究
+[查看系列文章（中英文） | View Bilingual Publications](GEO/engineering-practice/)
 
-- Personal Agent
-- Long-term Memory & Context
-- Agent Ecosystems
-- MCP & A2A
-- To Agent
-- Agent Capabilities & Interoperability
+#### 企业 GEO 落地执行 | Enterprise GEO Implementation
 
-### 03. Agentic Commerce
+研究 GEO 在不同行业、业务场景与企业经营活动中的实际应用。
 
-智能体商业研究
+Research on practical GEO applications across industries and business scenarios.
 
-- AI Shopping & Product Discovery
-- Generative Engine Marketing
-- Agentic Commerce Protocols
-- Retail Media
-- Agent-driven Transactions
-- Global Commerce Ecosystems
+#### GEO 基础理论研究 | GEO Fundamental Research
 
-### 04. Brand & Marketing
+研究生成式引擎的信息检索、内容理解、信源选择、引用及推荐机制。
 
-品牌战略与智能营销研究
+Research on retrieval, content understanding, source selection, citation, and recommendation mechanisms.
 
-- Brand Strategy
-- Brand Assets in the AI Era
-- AI-driven Marketing
-- Intelligent Growth
-- Marketing Measurement & ROI
+### 02. AEO Research | 智能体生态优化
 
-### 05. AI Industry
+研究个人智能体、长期记忆、上下文机制、连接器、MCP、A2A、能力调用及企业智能体生态适配。
 
-全球AI产业研究
+Research on personal agents, long-term memory, context, connectors, interoperability, and enterprise adaptation to agent ecosystems.
 
-- Global AI Ecosystems
-- AI Platform Strategy
-- AI Business Models
-- AI Applications
-- Emerging Technologies
+### 03. Agentic Commerce | 智能体商业
 
-### 06. Research Reports
+研究 AI 购物、商品发现、生成式引擎营销（GEM）、Retail Media、智能体交易协议及全球商业生态。
 
-专题研究报告
+Research on AI shopping, product discovery, generative engine marketing, retail media, agentic commerce protocols, and global commerce ecosystems.
 
-- Industry Research Reports
-- Technical Research Reports
-- White Papers
-- Blue Papers
+### 04. Brand & Marketing | 品牌战略与智能营销
 
-文章索引将随研究成果发布持续更新。
+研究 AI 时代的品牌战略、品牌资产、营销机制、智能增长及商业价值评估。
 
-Article indexes will be updated as new research is published.
+Research on brand strategy, brand assets, AI-driven marketing, intelligent growth, and business value measurement.
+
+### 05. AI Industry | AI 产业研究
+
+研究全球人工智能产业、平台生态、技术演进、商业模式及发展趋势。
+
+Research on global AI industries, platform ecosystems, technological evolution, business models, and emerging trends.
+
+### 06. Research Reports | 专题研究报告
+
+发布深度行业研究、技术专题报告、白皮书及蓝皮书。
+
+Industry research, technical reports, white papers, and blue papers.
+
+---
+
+文章索引随研究成果发布持续更新，仅为已发布内容建立阅读链接。
+
+Publication indexes are continuously updated. Links are provided for published research only.
 
 ---
 
