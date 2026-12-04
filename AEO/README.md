@@ -1,0 +1,66 @@
+# AEO Research | 智能体生态优化
+
+作者 / Author：秋鲸 Quinn
+
+---
+
+## 系列介绍 | About This Series
+
+本系列聚焦智能体生态优化（Agent Ecosystem Optimization, AEO），研究个人智能体、长期记忆、上下文机制、连接器、能力调用及企业智能体生态适配。
+
+This series explores Agent Ecosystem Optimization (AEO), personal agents, long-term memory, context, connectors, capability invocation, and enterprise adaptation to agent ecosystems.
+
+本文库采用 AEO 作为智能体生态优化的研究工作定义，区别于 Answer Engine Optimization（答案引擎优化），不将其视为既定行业标准。
+
+AEO is used here as a research working definition, distinct from Answer Engine Optimization, rather than an established industry standard.
+
+---
+
+## 中文文章 | Chinese Publications
+
+| 编号 | 文章标题 |
+| :--- | :--- |
+| 01 | [从 GEO 到 AEO：Personal Agent 时代的企业智能体生态适配与智能增长研究](01/geo-to-aeo-personal-agents.md) |
+
+## English Publications
+
+| No. | Article |
+| :--- | :--- |
+| 01 | [From GEO to AEO: Enterprise Adaptation and Intelligent Growth in the Personal Agent Era](01/geo-to-aeo-personal-agents.en.md) |
+
+---
+
+## Research Scope | 研究范围
+
+- Personal Agents and Long-term Memory
+- Context and Task Planning
+- Connectors and Interoperability
+- Enterprise Knowledge and Capability Interfaces
+- Agentic Commerce and Fulfillment
+- Task-level Measurement and Evaluation
+- Authorization, Safety and Governance
+
+## Research Principles | 研究原则
+
+- 证据驱动 / Evidence-driven research
+- 技术严谨 / Technical rigor
+- 可复现性 / Reproducibility
+- 研究透明性 / Research transparency
+- 独立思考 / Independent thinking
+- 商业应用价值 / Business relevance
+
+本系列持续更新，文章索引以实际发布的研究成果为准。
+
+This series is continuously updated. The publication index reflects published research only.
+
+---
+
+[返回研究文库 | Back to Qiujing Research](../README.md)
+
+[作者主页 | Author Profile](https://github.com/QiujingQuinn)
+
+[著作权声明 | Copyright Notice](../COPYRIGHT.md)
+
+---
+
+Copyright © 2026 Quinn (秋鲸). All Rights Reserved.
