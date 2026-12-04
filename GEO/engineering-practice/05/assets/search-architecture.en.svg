@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="463" height="676" viewBox="0 0 463 676" role="img" aria-labelledby="title">
+<title id="title">search architecture</title>
+<rect width="463" height="676" fill="#fff"/>
+<g stroke="#526984" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M217.5 50.2 C217.5 55.1 217.5 60.5 217.5 65.9"/>
+<polygon points="219.8 66.3 217.5 72.8 215.2 66.3" fill="#526984" stroke="none"/>
+<path d="M176.1 129.1 C166.3 135.5 156.1 142.2 146.7 148.3"/>
+<polygon points="147.7 150.3 141 152 145.2 146.5" fill="#526984" stroke="none"/>
+<path d="M217.5 129.3 C217.5 151.3 217.5 182.4 217.5 206"/>
+<polygon points="219.8 206.3 217.5 212.8 215.2 206.3" fill="#526984" stroke="none"/>
+<path d="M233.2 129.1 C252.1 162 281.5 213 281.5 213 C281.5 213 288.2 256.4 292.7 285.2"/>
+<polygon points="294.9 285 293.7 291.8 290.4 285.7" fill="#526984" stroke="none"/>
+<path d="M109.8 190.2 C108.2 197.9 106.3 206.8 104.6 215.1"/>
+<polygon points="106.8 215.8 103.3 221.7 102.3 214.9" fill="#526984" stroke="none"/>
+<path d="M217.7 269.3 C218.1 308 218.7 379.3 219.1 425.1"/>
+<polygon points="221.4 425.2 219.2 431.7 216.8 425.2" fill="#526984" stroke="none"/>
+<path d="M287.5 330.2 C276 353.5 255.8 394.5 240.3 425.8"/>
+<polygon points="242.2 427.1 237.3 431.9 238.2 425.1" fill="#526984" stroke="none"/>
+<path d="M99.5 260.2 C99.5 267.9 99.5 276.8 99.5 285.1"/>
+<polygon points="101.8 285.2 99.5 291.7 97.2 285.2" fill="#526984" stroke="none"/>
+<path d="M99.5 330.2 C99.5 335.1 99.5 340.5 99.5 345.9"/>
+<polygon points="101.8 346.3 99.5 352.8 97.2 346.3" fill="#526984" stroke="none"/>
+<path d="M137.5 409.2 C145.8 415.2 154.7 421.6 163.6 427.9"/>
+<polygon points="165.1 426.2 169 431.8 162.4 429.9" fill="#526984" stroke="none"/>
+<path d="M96.7 409 C93.6 438.7 88.6 487 85 521.9"/>
+<polygon points="87.2 522.5 84.3 528.7 82.7 522" fill="#526984" stroke="none"/>
+<path d="M166.6 506.2 C157.4 512.4 147.9 518.9 138.7 525.2"/>
+<polygon points="139.9 527.1 133.3 528.9 137.4 523.4" fill="#526984" stroke="none"/>
+<path d="M220.3 506.2 C220.4 514.4 220.6 523 220.8 531.1"/>
+<polygon points="223.1 531.2 220.9 537.8 218.5 531.3" fill="#526984" stroke="none"/>
+<path d="M277.8 506.2 C298 518.7 319.9 532.4 337.6 543.4"/>
+<polygon points="339.1 541.6 343.5 547 336.8 545.5" fill="#526984" stroke="none"/>
+<path d="M146.5 603 C158.8 609.8 171.3 616.6 182.5 622.7"/>
+<polygon points="183.6 620.7 188.2 625.8 181.4 624.7" fill="#526984" stroke="none"/>
+<path d="M221.5 594.4 C221.5 602.3 221.5 610.9 221.5 618.8"/>
+<polygon points="223.8 619.1 221.5 625.6 219.2 619.1" fill="#526984" stroke="none"/>
+<path d="M337.1 585 C314.8 596.4 286 611.1 262.7 623"/>
+<polygon points="263.8 625 256.9 625.9 261.7 621" fill="#526984" stroke="none"/>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" text-anchor="middle" fill="#162d45">
+<g class="node"><rect x="163" y="12" width="109" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="217.5" y="35.5">User query</text>
+</g>
+<g class="node"><rect x="155.5" y="73" width="124" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="217.5" y="96.5">Intent</text>
+<text x="217.5" y="114.5">identification</text>
+</g>
+<g class="node"><rect x="42.5" y="152" width="142" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="113.5" y="175.5">Query rewriting</text>
+</g>
+<g class="node"><rect x="159.5" y="213" width="116" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="217.5" y="236.5">Model prior</text>
+<text x="217.5" y="254.5">knowledge</text>
+</g>
+<g class="node"><rect x="235.5" y="292" width="122" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="296.5" y="315.5">User context</text>
+</g>
+<g class="node"><rect x="52" y="222" width="95" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="99.5" y="245.5">Retrieval</text>
+</g>
+<g class="node"><rect x="48" y="292" width="103" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="99.5" y="315.5">Reranking</text>
+</g>
+<g class="node"><rect x="39.5" y="353" width="120" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="99.5" y="376.5">Context</text>
+<text x="99.5" y="394.5">construction</text>
+</g>
+<g class="node"><rect x="154.5" y="432" width="130" height="74" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="219.5" y="455.5">Answer and</text>
+<text x="219.5" y="473.5">candidate</text>
+<text x="219.5" y="491.5">construction</text>
+</g>
+<g class="node"><rect x="12" y="529" width="137" height="74" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="80.5" y="552.5">Citation</text>
+<text x="80.5" y="570.5">attribution and</text>
+<text x="80.5" y="588.5">display</text>
+</g>
+<g class="node"><rect x="161" y="538" width="121" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="221.5" y="561.5">Entity</text>
+<text x="221.5" y="579.5">presentation</text>
+</g>
+<g class="node"><rect x="294.5" y="547" width="156" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="372.5" y="570.5">Recommendation</text>
+</g>
+<g class="node"><rect x="155" y="626" width="133" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="221.5" y="649.5">Final response</text>
+</g>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#344b63">
+</g>
+</svg>

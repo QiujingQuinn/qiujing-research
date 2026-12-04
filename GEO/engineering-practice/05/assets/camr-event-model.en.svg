@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="562" height="505" viewBox="0 0 562 505" role="img" aria-labelledby="title">
+<title id="title">camr event model</title>
+<rect width="562" height="505" fill="#fff"/>
+<g stroke="#526984" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M103 50.3 C103 55.9 103 62.1 103 68"/>
+<polygon points="105.3 68.2 103 74.7 100.7 68.2" fill="#526984" stroke="none"/>
+<path d="M126.4 113.3 C134.7 119.8 144 127.1 152.6 133.8"/>
+<polygon points="154.2 132.1 157.9 137.9 151.4 135.7" fill="#526984" stroke="none"/>
+<path d="M101.9 113.1 C100.4 135.9 97.9 175.6 96.1 204.1"/>
+<polygon points="98.4 204.4 95.7 210.8 93.8 204.1" fill="#526984" stroke="none"/>
+<path d="M161.3 176.1 C151.6 185 139.7 196 128.6 206.2" stroke-dasharray="4 3"/>
+<polygon points="129.9 208.1 123.6 210.8 126.8 204.7" fill="#526984" stroke="none"/>
+<path d="M248.7 169.8 C338.5 185.4 486 211 486 211 C486 211 488.9 246.8 491 272.2"/>
+<polygon points="493.3 272.1 491.5 278.8 488.7 272.5" fill="#526984" stroke="none"/>
+<path d="M107.9 267 C116.7 284.2 128.1 306.3 136.6 322.9"/>
+<polygon points="138.7 321.9 139.6 328.8 134.6 324" fill="#526984" stroke="none"/>
+<path d="M144.2 267 C178 285.2 221.9 308.8 253.3 325.6"/>
+<polygon points="254.7 323.8 259.4 328.9 252.6 327.9" fill="#526984" stroke="none"/>
+<path d="M320 367.3 C329.7 373.9 340.7 381.4 350.8 388.2"/>
+<polygon points="352.2 386.4 356.3 391.9 349.7 390.2" fill="#526984" stroke="none"/>
+<path d="M237.2 267 C217.8 284.7 192.6 307.5 174.1 324.2"/>
+<polygon points="175.5 326.1 169.1 328.8 172.4 322.7" fill="#526984" stroke="none"/>
+<path d="M273.6 267 C277.7 283.9 282.9 305.5 286.9 322"/>
+<polygon points="289.2 321.9 288.6 328.8 284.8 323" fill="#526984" stroke="none"/>
+<path d="M397.6 258.1 C376.1 276.4 342.8 304.7 319.6 324.4"/>
+<polygon points="320.9 326.3 314.5 328.8 318 322.8" fill="#526984" stroke="none"/>
+<path d="M397.7 430.3 C402.6 436.3 408 443.1 413.1 449.5"/>
+<polygon points="415 448.2 417.3 454.7 411.5 451.1" fill="#526984" stroke="none"/>
+<path d="M486.6 317.3 C475.5 348.8 452.9 413.5 440.5 448.7"/>
+<polygon points="442.6 449.6 438.3 454.9 438.3 448.1" fill="#526984" stroke="none"/>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" text-anchor="middle" fill="#162d45">
+<g class="node"><rect x="52" y="12" width="102" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="103" y="35.5">Discovery</text>
+</g>
+<g class="node"><rect x="55.5" y="75" width="95" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="103" y="98.5">Retrieval</text>
+</g>
+<g class="node"><rect x="113.5" y="138" width="135" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="181" y="161.5">Visible citation</text>
+</g>
+<g class="node"><rect x="12" y="211" width="164" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="94" y="234.5">Answer claims and</text>
+<text x="94" y="252.5">evidence</text>
+</g>
+<g class="node"><rect x="104.5" y="329" width="89" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="149" y="352.5">Mention</text>
+</g>
+<g class="node"><rect x="215" y="329" width="156" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="293" y="352.5">Recommendation</text>
+</g>
+<g class="node"><rect x="188" y="211" width="158" height="56" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="267" y="234.5">Prior knowledge</text>
+<text x="267" y="252.5">and other data</text>
+</g>
+<g class="node"><rect x="358" y="220" width="122" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="419" y="243.5">User context</text>
+</g>
+<g class="node"><rect x="345" y="392" width="76" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="383" y="415.5">Action</text>
+</g>
+<g class="node"><rect x="376.5" y="455" width="111" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="432" y="478.5">Conversion</text>
+</g>
+<g class="node"><rect x="436" y="279" width="114" height="38" rx="7" fill="#eef3fa" stroke="#6682a5" stroke-width="1.1"/>
+<text x="493" y="302.5">Source visit</text>
+</g>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#344b63">
+<text x="184" y="197">Audit mapping</text>
+</g>
+</svg>

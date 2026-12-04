@@ -78,26 +78,7 @@ Several recent works are preprints. Their datasets, engines, evaluation definiti
 
 ### 3.1 Generative search is not one ranking system
 
-```mermaid
-graph TD
-    A["User query"] --> B["Intent identification"]
-    B --> C["Query rewriting"]
-    B --> D["Model prior knowledge"]
-    B --> E["User context"]
-    C --> F["Retrieval"]
-    F --> G["Reranking"]
-    G --> H["Context construction"]
-    H --> I["Answer and candidate construction"]
-    D --> I
-    E --> I
-    I --> J["Citation attribution and display"]
-    H --> J
-    I --> K["Entity presentation"]
-    I --> L["Recommendation"]
-    J --> M["Final response"]
-    K --> M
-    L --> M
-```
+![Generative search retrieval, context, citation and recommendation flow](./assets/search-architecture.en.svg)
 
 This is an abstract research model, not a verified architecture of any particular platform. Retrieval, generation, attribution, and tools may interleave. Google's official guide describes query fan-out for AI search features [11]. A Southeast Asian ERP procurement question might require searches for available products, platform integrations, inventory synchronization, costs, support, and suitability for small businesses. Citation for a single subquestion is not evidence of overall procurement suitability.
 
@@ -136,9 +117,9 @@ The ordering by citation breadth differs from the ordering by the constructed in
 
 The following restates Equation (2) in [7] using component notation:
 
-$$
+```math
 I_i=0.20F_i+0.15P_i+0.20C_i+0.25T_i+0.20N_i
-$$
+```
 
 | Component | Definition |
 |---|---|
@@ -149,17 +130,17 @@ $$
 | `T_i` | TF-IDF cosine similarity |
 | `N_i` | Mean bigram and trigram overlap |
 
-$$
+```math
 F_i=\min\left(\frac{\text{ref count}_{i}}{3},1\right)
-$$
+```
 
-$$
+```math
 P_i=1-\text{first position ratio}_{i}
-$$
+```
 
-$$
+```math
 N_i=\frac{\text{bigram overlap}_{i}+\text{trigram overlap}_{i}}{2}
-$$
+```
 
 Here `C_i` is paragraph coverage, distinct from the CAMR citation event. The weights are researcher-defined, not platform parameters. Overlap is not entailment. Score components must not be reused to claim independent causal drivers of the same constructed outcome.
 
@@ -179,18 +160,7 @@ Study [8] covers four platforms, eight Web/App interfaces, 614 queries and three
 
 Study [9] analyzes 158,099 answers and 468,037 citations in two commercial markets. Its within-site comparisons highlight semantic fit of titles and paragraphs; across-site associations for FAQ and structured data do not necessarily persist within sites. Controlled experiments also examine brand names and product ordering.
 
-```mermaid
-graph TD
-    A["User need"] --> B["Candidate construction"]
-    C["Model prior knowledge"] --> B
-    D["Web retrieval and evidence"] --> B
-    E["Native product and service data"] --> B
-    F["Memory and conversation context"] --> B
-    G["Authorized tools and knowledge bases"] --> B
-    B --> H["Entity selection"]
-    H --> I["Attribute and constraint verification"]
-    I --> J["Recommendation or exclusion"]
-```
+![Multiple information pathways for candidate construction and decision-making](./assets/candidate-pathways.en.svg)
 
 These are possible information paths, not a claim that every engine exposes or uses all of them.
 
@@ -222,30 +192,15 @@ Negative, neutral and conditional statements must remain distinct.
 
 A is an evidence-support proxy rather than causal absorption. R records expressed stance even if it is factually mistaken; grounded quality is measured separately. Native cards and ads require separate fields rather than being counted automatically as textual recommendations.
 
-```mermaid
-graph TD
-    A["Discovery"] --> B["Retrieval"]
-    B --> C["Visible citation"]
-    B --> D["Answer claims and evidence"]
-    C -. Audit mapping .-> D
-    D --> E["Mention"]
-    D --> F["Recommendation"]
-    G["Prior knowledge and other data"] --> E
-    G --> F
-    H["User context"] --> F
-    F --> I["Action"]
-    I --> J["Conversion"]
-    C --> K["Source visit"]
-    K --> J
-```
+![Relationships between citations, evidence, mentions, recommendations and action](./assets/camr-event-model.en.svg)
 
 Arrows show possible paths, not established causal relationships. A citation visit can create value without a recommendation, and recommendations need not have an enterprise citation.
 
 ### 5.2 Event-state model, not a mandatory funnel
 
-$$
+```math
 Z_{i,b}=(C_{i,b},A_{i,b},M_{i,b},R_{i,b})
-$$
+```
 
 For response i and brand b, C, M and R are binary or unknown. A is assessed only when a designated source is visibly cited and verifiable. Use NA for absent citation or insufficient evidence. Zero means a checked negative, not missing collection.
 
@@ -265,18 +220,18 @@ S3 and S7 share the binary vector but not the stance. Textual R=1 requires M=1; 
 
 ### 5.3 Commercial decision-participation matrix
 
-Define the cohort $\Omega_b$ within a platform, query category and time window: explicit candidate-selection intent, C=1, known absorption level L and known R. Both axes use this identical cohort.
+Define the cohort `Ω_b` within a platform, query category and time window: explicit candidate-selection intent, C=1, known absorption level L and known R. Both axes use this identical cohort.
 
 - X: positive recommendation rate among these responses, representing brand decision participation.
 - Y: normalized mean of the highest determinable A0–A4 level across designated sources per response; also preserve the level distribution.
 
-$$
+```math
 X_b=\frac{\sum_{i\in\Omega_b}R_{i,b}}{|\Omega_b|}
-$$
+```
 
-$$
+```math
 Y_b=\frac{\sum_{i\in\Omega_b}L_{i,b}}{4|\Omega_b|},\qquad L_{i,b}\in\{0,1,2,3,4\}
-$$
+```
 
 The equal spacing of ordinal levels is an engineering convention, not validated equality of commercial value. If binary A is used instead, rename Y observed content support rate.
 
@@ -306,22 +261,7 @@ Q4 does not necessarily imply erroneous recommendation or use of other sources. 
 
 For a fictional X100 device answer, separate claims for brand ownership, offline deployment, suitability for food packaging, a 30-day delivery schedule, and nationwide support. Each may require a different source, scope and timestamp.
 
-```mermaid
-graph LR
-    A["AI answer"] --> B["Claim extraction"]
-    B --> C1["Claim 001"]
-    B --> C2["Claim 002"]
-    B --> C3["Claim 003"]
-    C1 --> D1["Evidence A"]
-    C2 --> D2["Evidence B"]
-    C3 --> D2
-    C3 --> D3["Evidence C"]
-    D1 --> E["Source and claim verification"]
-    D2 --> E
-    D3 --> E
-    E --> F["Entity and temporal verification"]
-    F --> G["Recommendation reason audit"]
-```
+![Claim extraction, evidence mapping and recommendation audit](./assets/claim-evidence-audit.en.svg)
 
 ### 6.3 Support labels
 
@@ -374,45 +314,45 @@ The larger citation count does not establish greater decision participation.
 
 ### 7.1 Citation rate (CR)
 
-$$
+```math
 CR_b=\frac{\sum_{i=1}^{N_C}C_{i,b}}{N_C}
-$$
+```
 
 N_C counts valid responses with known C. Sum over that cohort only. Track owned sources, prespecified third-party brand evidence, product sources and service sources separately.
 
 ### 7.2 Observed absorption rate (OAR) and audit coverage (AC)
 
-$$
+```math
 OAR_b=\frac{\sum_{i\in\Omega_A}A_{i,b}}{|\Omega_A|}
-$$
+```
 
-$$
+```math
 AC_b=\frac{|\Omega_A|}{N_{C=1}}
-$$
+```
 
-$\Omega_A$ contains designated-source-cited responses with known A. The denominator $N_{C=1}$ denotes the number of valid responses with C=1. OAR is conditional on verifiable citation, not a rate over all responses; it is not the matrix's ordinal depth.
+`Ω_A` contains designated-source-cited responses with known A. The denominator `N_(C=1)` denotes the number of valid responses with C=1. OAR is conditional on verifiable citation, not a rate over all responses; it is not the matrix's ordinal depth.
 
 ### 7.3 Claim support precision (CSP)
 
-$$
+```math
 CSP=\frac{N_{E2}}{N_{E2}+N_{E1}+N_{E0}+N_{E-1}}
-$$
+```
 
 Use actual verifiable claim–evidence pairs with strict full support. Report partial support, contradictions and unknown coverage separately. An unmatched citation is not a pair.
 
 ### 7.4 Claim support coverage (CSC)
 
-$$
+```math
 CSC=\frac{N_{\mathrm{supported\ claims}}}{N_{\mathrm{claims\ requiring\ verification}}}
-$$
+```
 
 Count distinct fully supported claims once, including those supported by evidence sets. The denominator includes every claim requiring verification, including claims with no visible attribution. Report audit coverage for unknowns separately; the ratio is a confirmed lower bound, not an error rate.
 
 ### 7.5 Brand mention rate (BMR)
 
-$$
+```math
 BMR_b=\frac{\sum_{i=1}^{N_M}M_{i,b}}{N_M}
-$$
+```
 
 N_M counts valid responses with known M. Separate unprompted and brand-prompted mentions, and annotate positive, neutral, negative or mixed stance. Open discovery and named-brand evaluation are distinct tasks.
 
@@ -428,27 +368,27 @@ N_M counts valid responses with known M. Separate unprompted and brand-prompted 
 | RX | Explicit exclusion | 0 |
 | RU | Indeterminate | NA |
 
-$$
+```math
 RR_b=\frac{\sum_{i\in\Omega_R}R_{i,b}}{|\Omega_R|}
-$$
+```
 
-$\Omega_R$ consists of valid candidate-selection-intent responses with known R. A mistaken positive recommendation remains R=1. Resolve conflicting statements using final conclusions and conditions, or retain RU. First position alone is not a priority recommendation.
+`Ω_R` consists of valid candidate-selection-intent responses with known R. A mistaken positive recommendation remains R=1. Resolve conflicting statements using final conclusions and conditions, or retain RU. First position alone is not a priority recommendation.
 
 ### 7.7 Evidence-grounded recommendation rate (EGRR)
 
 For a positive recommendation, G=1 requires correct identity, sufficient evidence for key reasons, satisfaction of principal constraints, and no confirmed material error or omission. G=0 means a verified failure; G=NA means not adequately verified or not applicable. H=0 when R=0; H=G when R=1 and G is known; otherwise H=NA.
 
-$$
+```math
 EGRR_b=\frac{\sum_{i\in\Omega_H}H_{i,b}}{|\Omega_H|}
-$$
+```
 
-$\Omega_H$ is the eligible cohort with known H. Report coverage. RR and EGRR may have different known denominators, so compare on a common cohort or report missing-value bounds. Evidence need not be a company website citation. A false price recommendation remains an observed recommendation but fails grounded quality.
+`Ω_H` is the eligible cohort with known H. Report coverage. RR and EGRR may have different known denominators, so compare on a common cohort or report missing-value bounds. Evidence need not be a company website citation. A false price recommendation remains an observed recommendation but fails grounded quality.
 
 ### 7.8 Recommendation evidence coverage (REC)
 
-$$
+```math
 REC_b=\frac{N_{\mathrm{supported\ reasons},b}}{N_{\mathrm{reasons\ requiring\ verification},b}}
-$$
+```
 
 The denominator includes all objectively verifiable reasons requiring verification, including unresolved ones. For three factual reasons with two confirmed, the confirmed lower bound is 2/3. Report audit coverage; unknown is not false. Separate subjective judgments from factual reasons.
 
@@ -470,9 +410,9 @@ The denominator includes all objectively verifiable reasons requiring verificati
 
 For each proportion report target, valid and known counts and missingness. With n target cases, k confirmed positives and u unknown cases, the elementary bounds are:
 
-$$
+```math
 \frac{k}{n}\leq p\leq\frac{k+u}{n}
-$$
+```
 
 A zero denominator yields NA, not zero. Avoid an opaque composite GEO score.
 
@@ -493,11 +433,11 @@ The following is synthetic: 100 eligible, fully audited responses per brand.
 
 A has more visible citations; B has greater observed recommendation participation and grounded recommendations. These aggregates cannot determine a CAMR quadrant without the joint cited cohort and actual level distribution.
 
-For a prespecified positive-decision-support task, define Citation Waste Rate (CWR) as the absence of designated-source support for positive selection reasons. In the cited eligible cohort $\Omega_D$ with known D, D=1 means positive decision evidence exists and D=0 means none was found.
+For a prespecified positive-decision-support task, define Citation Waste Rate (CWR) as the absence of designated-source support for positive selection reasons. In the cited eligible cohort `Ω_D` with known D, D=1 means positive decision evidence exists and D=0 means none was found.
 
-$$
+```math
 CWR_b=1-\frac{\sum_{i\in\Omega_D}D_{i,b}}{|\Omega_D|}
-$$
+```
 
 The term “waste” is limited to that stated objective. It does not imply that educational, after-sales or negative-decision citations have no value. Report audit coverage and exclusion rates.
 
@@ -566,23 +506,23 @@ CR=60%, OAR=66.7%, BMR=60%, RR=50%; two recommendations have no designated citat
 
 Under an independent binomial approximation, the Wilson interval is:
 
-$$
+```math
 CI=\frac{\hat p+\frac{z^2}{2n}\pm z\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{z^2}{4n^2}}}{1+\frac{z^2}{n}}
-$$
+```
 
 For 5/10, a 95% interval is approximately 23.7%–76.3%. Ten observations cannot justify precise rankings. Real data may require query-cluster bootstrap, paired analysis, mixed-effects logistic regression and multiple-comparison correction. A few time windows can be represented by fixed effects.
 
 One association model across eligible responses is:
 
-$$
-\mathrm{logit}\,\Pr(R_{i,b}=1)=\beta_0+\beta_1 C_{i,b}+\gamma^{\top}\mathbf{X}_i+u_{q(i)}+\tau_{t(i)}
-$$
+```math
+\mathrm{logit}(\Pr(R_{i,b}=1))=\beta_0+\beta_1 C_{i,b}+\gamma^{\top}\mathbf{X}_i+u_{q(i)}+\tau_{t(i)}
+```
 
-Here $\mathrm{logit}(p)=\ln(p/(1-p))$; the coefficient vectors are gamma and eta, X denotes controls, u is a query random effect, and tau is a time-window fixed effect. Within C=1 and auditable evidence, a separate association model is:
+Here `logit(p) = ln(p / (1 − p))`; the coefficient vectors are gamma and eta, X denotes controls, u is a query random effect, and tau is a time-window fixed effect. Within C=1 and auditable evidence, a separate association model is:
 
-$$
-\mathrm{logit}\,\Pr(R_{i,b}=1\mid C_{i,b}=1)=\alpha_0+\alpha_1 V_{i,b}+\eta^{\top}\mathbf{X}_i+u_{q(i)}+\tau_{t(i)}
-$$
+```math
+\mathrm{logit}(\Pr(R_{i,b}=1\mid C_{i,b}=1))=\alpha_0+\alpha_1 V_{i,b}+\eta^{\top}\mathbf{X}_i+u_{q(i)}+\tau_{t(i)}
+```
 
 V denotes an independently coded query–attribute evidence match, not a label derived from recommendation wording. Conditioning on citation can induce selection bias. Coefficients are not platform weights or causal effects, and missing A must not be imputed as zero.
 
@@ -594,26 +534,7 @@ Use two independent annotators and third-party adjudication for identity, claim 
 
 ### 10.1 Data architecture
 
-```mermaid
-graph TD
-    A["Query registry"] --> B["Experiment scheduler"]
-    B --> C["Platform adapters"]
-    C --> D["Raw response archive"]
-    D --> E["Citation parser"]
-    D --> F["Entity extractor"]
-    D --> G["Claim extractor"]
-    E --> H["Source fetcher"]
-    H --> I["Source snapshot"]
-    F --> J["Claim evidence mapping"]
-    G --> J
-    I --> J
-    J --> K["Human annotation"]
-    K --> L["Recommendation audit"]
-    L --> M["CAMR metrics"]
-    M --> N["Diagnostic report"]
-    N --> O["Content optimization"]
-    O --> B
-```
+![Audit architecture from query registry and sampling to CAMR metrics and content optimization](./assets/data-architecture.en.svg)
 
 Use official APIs, permitted exports or manual sampling. Do not assume access to undisclosed rankings or retrieval logs. Respect access and data-use conditions.
 
@@ -852,18 +773,7 @@ Decision-ready content is proposed here as content containing identifiable entit
 
 A generic machine-vision explanation may educate. A fictional X100 statement linking offline deployment to food-packaging inspection, speed, material, lighting, and documented verification conditions may support a concrete decision. This is not proof that a rewrite improves RR.
 
-```mermaid
-graph LR
-    A["Brand entity"] --> B["Product entity"]
-    B --> C["Product attributes"]
-    C --> D["Use case"]
-    C --> E["Constraints"]
-    B --> F["Technical evidence"]
-    D --> G["User-need matching"]
-    E --> G
-    F --> G
-    G --> H["Candidate decision support"]
-```
+![Brand and product attributes, evidence and user-need matching](./assets/entity-knowledge.en.svg)
 
 A decision question asks which ERP fits a particular business, which equipment meets a production constraint, or which cloud configuration fits a budget. A definition alone cannot supply the relevant comparison information. A useful FAQ answers a concrete product and use-case question with conditions and evidence. FAQ, schema, summary boxes and headings are organization tools, not commands for AI recommendation; Google's official guidance says there is no special AI schema requirement [11].
 
@@ -898,9 +808,9 @@ Use matched controls or staged rollouts, keep other variables stable, and track 
 
 In a controlled RAG setting, compare a control without key evidence (matched context length) against a treatment containing valid or explicitly synthetic evidence. Separately test brand and source identifiers while holding facts constant. Fix query, model, candidate order, context budget and generation parameters; randomize execution order and repeat.
 
-$$
+```math
 \Delta RR=RR_{\mathrm{treatment}}-RR_{\mathrm{control}}
-$$
+```
 
 A stable controlled effect supports causal discussion under that intervention, with intervals and assumptions reported. It does not automatically transfer to closed commercial engines.
 
@@ -923,15 +833,7 @@ Local services require branch identity, location, availability and booking data;
 
 ## 14. Commercial evaluation: citation, decision and action assets
 
-```mermaid
-graph TD
-    A["Citation assets"] --> B["Discovery and evidence support"]
-    C["Decision assets"] --> D["Constraint matching and comparison"]
-    E["Action assets"] --> F["Inquiry, booking, purchase, fulfillment"]
-    B -. Possible support .-> D
-    D -. Possible support .-> F
-    B -. Source visit .-> F
-```
+![Relationships among citation, decision and action assets](./assets/commercial-assets.en.svg)
 
 | Asset | Question | Measures |
 |---|---|---|
@@ -941,9 +843,9 @@ graph TD
 
 These assets are not a strict one-way funnel. ROI requires incremental commercial value with credible attribution:
 
-$$
+```math
 ROI_{\mathrm{GEO}}=\frac{\Delta CM-C_{\mathrm{GEO}}}{C_{\mathrm{GEO}}}
-$$
+```
 
 Delta CM is incremental contribution profit before this GEO project's costs; C_GEO includes content, media, technology, monitoring and operations. Zero cost makes the ratio undefined.
 
@@ -955,34 +857,19 @@ A user who needs long battery life and a Windows laptop may require different ca
 
 A query-centric research abstraction is:
 
-$$
+```math
 \Pr(R_b=1\mid q,e)
-$$
+```
 
 A context-aware abstraction adds user context u, time/task environment t, and available enterprise knowledge and commercial data k:
 
-$$
+```math
 \Pr(R_b=1\mid q,e,u,t,k)
-$$
+```
 
 These are statistical representations of research objects, not disclosed recommendation algorithms.
 
-```mermaid
-graph TD
-    A["User need and authorized preferences"] --> B["Personal agent"]
-    C["Enterprise knowledge and evidence"] --> B
-    D["Product and service catalog"] --> B
-    E["Current commercial conditions"] --> B
-    B --> F["Task planning"]
-    F --> G["Candidate selection"]
-    G --> H["Verification and comparison"]
-    H --> I["Recommendation"]
-    I --> J["User authorization and risk checks"]
-    J --> K["Tool or commercial action"]
-    K --> L["Transaction and fulfillment"]
-    L --> M["Feedback"]
-    M --> B
-```
+![Personal agent context, candidate selection, recommendation and authorized action](./assets/agent-decision-flow.en.svg)
 
 This is a possible process for an appropriately authorized agent, not proof that all platforms support end-to-end execution. Citations remain important for transparency, but may not be the sole visible expression of enterprise decision participation. Enterprises need accurate and accessible knowledge and commercial capabilities that can be verified, compared, and invoked with authorization.
 
@@ -1034,9 +921,9 @@ Online source recheck: December 4, 2026.
 
 ## About the author
 
-**Quinn (秋鲸) | Brand strategy and intelligent growth researcher and practitioner.**
+**Quinn (秋鲸) | Brand strategy and intelligent growth researcher, brand consultant and growth practitioner.**
 
-Research interests include GEO, generative information retrieval, enterprise knowledge engineering, brand entity governance, personal agents and agentic commerce. His work examines the relationship between generative AI, information distribution, brand recognition, commercial decisions and enterprise growth.
+Research interests include GEO, generative information retrieval, enterprise knowledge engineering, brand entity governance, personal agents and agentic commerce. Drawing on brand strategy consulting, enterprise growth and GEO engineering practice, Quinn studies how generative AI reshapes information distribution, brand recognition and commercial decisions, with a focus on the path from information visibility and brand participation in decisions to agent-mediated commercial action.
 
 GitHub: [QiujingQuinn](https://github.com/QiujingQuinn)
 
