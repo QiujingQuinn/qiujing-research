@@ -1,0 +1,87 @@
+
+# 企业 GEO 工程化实践
+
+**Enterprise GEO Engineering Practice**
+
+作者 / Author：秋鲸 Quinn
+
+---
+
+## 系列介绍 | About This Series
+
+本系列聚焦生成式引擎优化（Generative Engine Optimization, GEO）的企业级工程化研究，涵盖信息检索、事实主张、证据管理、知识工程、信源引用、实体解析、实体治理及监测评估体系。
+
+研究关注企业如何建立可维护、可验证、可计算、可复现的 GEO 工程体系，并探索生成式人工智能环境下企业知识基础设施的建设与演进。
+
+This research series explores enterprise-level GEO engineering, covering information retrieval, claims, evidence management, knowledge engineering, source citations, entity resolution, entity governance, measurement, and evaluation.
+
+It focuses on maintainable, verifiable, computable, and reproducible GEO engineering systems and the evolution of enterprise knowledge infrastructure in the era of generative AI.
+
+---
+
+## 中文文章 | Chinese Publications
+
+| 编号 | 文章标题 |
+| :--- | :--- |
+| 01 | [企业 GEO 工程化实践（一）：从 Claim、Evidence、RAG 到生成式 AI 引用监测](01/enterprise-geo-engineering.md) |
+| 02 | [企业 GEO 工程化实践（二）：如何建立可计算、可复现的 GEO 评估体系](02/geo-evaluation-framework.md) |
+| 03 | [企业 GEO 工程化实践（三）：从 Entity Resolution 到 GEO Identity Layer](03/geo-identity-layer.md) |
+| 04 | [企业 GEO 工程化实践（四）：品牌如何搭建可长期维护的 Entity Governance System](04/entity-governance-system.md) |
+
+## English Publications
+
+| No. | Article |
+| :--- | :--- |
+| 01 | [Enterprise GEO Engineering Practice (I): From Claims and Evidence to RAG and Generative AI Citation Monitoring](01/enterprise-geo-engineering.en.md) |
+| 02 | [Enterprise GEO Engineering Practice (II): Building a Computable and Reproducible GEO Evaluation Framework](02/geo-evaluation-framework.en.md) |
+| 03 | [Enterprise GEO Engineering Practice (III): From Entity Resolution to the GEO Identity Layer](03/geo-identity-layer.en.md) |
+| 04 | [Enterprise GEO Engineering Practice (IV): Building a Sustainable Entity Governance System for Brands](04/entity-governance-system.en.md) |
+
+---
+
+## Research Scope | 研究范围
+
+- Generative AI Search and Retrieval
+- Claim and Evidence Management
+- Retrieval-Augmented Generation (RAG)
+- Knowledge Engineering
+- Citation Monitoring and Evaluation
+- GEO Measurement Frameworks
+- Entity Resolution and Entity Linking
+- GEO Identity Layer
+- Entity Governance
+
+## Research Principles | 研究原则
+
+- 证据驱动 / Evidence-driven research
+- 技术严谨 / Technical rigor
+- 可复现性 / Reproducibility
+- 研究透明性 / Research transparency
+- 独立思考 / Independent thinking
+- 商业应用价值 / Business relevance
+
+本系列持续更新，文章索引以实际发布的研究成果为准。
+
+This series is continuously updated. The publication index reflects published research only.
+
+---
+
+## Citation | 研究引用
+
+引用本系列研究文章时，请注明作者、文章标题、发布日期及原文链接。
+
+When citing this research, please include the author's name, article title, publication date, and original URL.
+
+- Author: 秋鲸 Quinn
+- Series: Enterprise GEO Engineering Practice
+- Repository: Qiujing Research
+
+---
+
+[返回研究文库 | Back to Qiujing Research](../../README.md)
+
+[作者主页 | Author Profile](https://github.com/QiujingQuinn)
+
+---
+
+Copyright © 2026 秋鲸 Quinn. All Rights Reserved.
