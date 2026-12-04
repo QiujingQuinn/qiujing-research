@@ -43,9 +43,9 @@ This repository publishes original research articles, technical analyses, indust
 
 #### [企业 GEO 工程化实践 | Enterprise GEO Engineering Practice](GEO/engineering-practice/)
 
-面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理及监测评估。
+面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理、内容吸收、AI 推荐及监测评估。
 
-An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, and evaluation frameworks.
+An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, content absorption, AI recommendation, and evaluation frameworks.
 
 [查看系列文章（中英文） | View Bilingual Publications](GEO/engineering-practice/)
 

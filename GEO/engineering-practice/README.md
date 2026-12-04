@@ -27,6 +27,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [企业 GEO 工程化实践（二）：如何建立可计算、可复现的 GEO 评估体系](02/geo-evaluation-framework.md) |
 | 03 | [企业 GEO 工程化实践（三）：从 Entity Resolution 到 GEO Identity Layer](03/geo-identity-layer.md) |
 | 04 | [企业 GEO 工程化实践（四）：品牌如何搭建可长期维护的 Entity Governance System](04/entity-governance-system.md) |
+| 05 | [AI 引用不等于 AI 推荐：从 Citation Selection 到 Citation Absorption 的 GEO 机制与商业决策评估](05/ai-citations-and-recommendations.md) |
 
 ## English Publications
 
@@ -36,6 +37,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [Enterprise GEO Engineering Practice (II): Building a Computable and Reproducible GEO Evaluation Framework](02/geo-evaluation-framework.en.md) |
 | 03 | [Enterprise GEO Engineering Practice (III): From Entity Resolution to the GEO Identity Layer](03/geo-identity-layer.en.md) |
 | 04 | [Enterprise GEO Engineering Practice (IV): Building a Sustainable Entity Governance System for Brands](04/entity-governance-system.en.md) |
+| 05 | [AI Citations Are Not AI Recommendations: From Citation Selection to Citation Absorption in GEO and Commercial Decision Evaluation](05/ai-citations-and-recommendations.en.md) |
 
 ---
 
@@ -50,6 +52,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 - Entity Resolution and Entity Linking
 - GEO Identity Layer
 - Entity Governance
+- Citation Absorption and Recommendation Evaluation (CAMR)
 
 ## Research Principles | 研究原则
 
