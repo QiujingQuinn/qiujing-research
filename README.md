@@ -61,11 +61,13 @@ Research on practical GEO applications across industries and business scenarios.
 
 Research on retrieval, content understanding, source selection, citation, and recommendation mechanisms.
 
-### 02. AEO Research | 智能体生态优化
+### 02. [AEO Research | 智能体生态优化](AEO/)
 
 研究个人智能体、长期记忆、上下文机制、连接器、MCP、A2A、能力调用及企业智能体生态适配。
 
 Research on personal agents, long-term memory, context, connectors, interoperability, and enterprise adaptation to agent ecosystems.
+
+[查看系列文章（中英文） | View Bilingual Publications](AEO/)
 
 ### 03. Agentic Commerce | 智能体商业
 
