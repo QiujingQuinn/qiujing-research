@@ -150,15 +150,15 @@ $$
 | `N_i` | Mean bigram and trigram overlap |
 
 $$
-F_i=\min\left(\frac{\mathrm{ref\_count}_i}{3},1\right)
+F_i=\min\left(\frac{\text{ref count}_{i}}{3},1\right)
 $$
 
 $$
-P_i=1-\mathrm{first\_position\_ratio}_i
+P_i=1-\text{first position ratio}_{i}
 $$
 
 $$
-N_i=\frac{\mathrm{bigram\_overlap}_i+\mathrm{trigram\_overlap}_i}{2}
+N_i=\frac{\text{bigram overlap}_{i}+\text{trigram overlap}_{i}}{2}
 $$
 
 Here `C_i` is paragraph coverage, distinct from the CAMR citation event. The weights are researcher-defined, not platform parameters. Overlap is not entailment. Score components must not be reused to claim independent causal drivers of the same constructed outcome.

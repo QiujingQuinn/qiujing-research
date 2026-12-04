@@ -245,15 +245,15 @@ $$
 | `N_i` | Bigram 与 Trigram 平均重合度 |
 
 $$
-F_i=\min\left(\frac{\mathrm{ref\_count}_i}{3},1\right)
+F_i=\min\left(\frac{\text{ref count}_{i}}{3},1\right)
 $$
 
 $$
-P_i=1-\mathrm{first\_position\_ratio}_i
+P_i=1-\text{first position ratio}_{i}
 $$
 
 $$
-N_i=\frac{\mathrm{bigram\_overlap}_i+\mathrm{trigram\_overlap}_i}{2}
+N_i=\frac{\text{bigram overlap}_{i}+\text{trigram overlap}_{i}}{2}
 $$
 
 此处的 $C_i$ 是原论文段落覆盖变量，不同于后文 CAMR 的 Citation 二元事件 $C$。
