@@ -20,7 +20,7 @@ This article addresses three questions: how to define computable answer-level me
 
 ## 2. Evaluation objects and a shared data contract
 
-[Enterprise GEO Engineering Practice (I)](enterprise-geo-engineering.en.md) introduced the Entity Matrix, Claim Matrix, Evidence Matrix, Query Matrix, Channel Matrix, and Knowledge Hub as a general reference architecture. Rather than redefining these objects, this article adds Observation records and annotation relationships.
+[Enterprise GEO Engineering Practice (I)](../01/enterprise-geo-engineering.en.md) introduced the Entity Matrix, Claim Matrix, Evidence Matrix, Query Matrix, Channel Matrix, and Knowledge Hub as a general reference architecture. Rather than redefining these objects, this article adds Observation records and annotation relationships.
 
 ```mermaid
 flowchart TD
