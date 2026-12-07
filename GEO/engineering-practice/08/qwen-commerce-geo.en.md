@@ -62,7 +62,7 @@ The 2025 launch also reported a 20-percentage-point improvement in complex seman
 Taobao's algorithm disclosure describes search intent recognition, candidate retrieval and ranking, and personalization and diversity in recommendation [8]. Its scope and tasks do not establish the full technical implementation of the Qwen shopping assistant. Cosine similarity illustrates one common approach to vector retrieval:
 
 ```math
-\operatorname{cos}(q,p)=\frac{q\cdot p}{\lVert q\rVert_2\,\lVert p\rVert_2}
+\cos(q,p)=\frac{q\cdot p}{\lVert q\rVert_2\,\lVert p\rVert_2}
 ```
 
 Here q and p are nonzero query and product vectors. This is a mathematical definition, not Qwen's ranking function. Semantic similarity cannot replace verification of hard constraints such as a budget ceiling or mandatory automatic dust collection for a specific SKU.
