@@ -23,7 +23,7 @@ This repository publishes original research articles, technical analyses, indust
 
 | 研究领域 | Research Area | 核心研究方向 |
 | :--- | :--- | :--- |
-| GEO | Generative Engine Optimization | AI搜索、信源引用、实体治理、知识工程 |
+| GEO | Generative Engine Optimization | AI搜索、信源引用、实体治理、知识工程、多模态检索 |
 | AEO | Agent Ecosystem Optimization | 个人智能体、长期记忆、连接器、能力调用 |
 | 智能体商业 | Agentic Commerce | AI购物、商品发现、交易协议、Retail Media |
 | 品牌与营销 | Brand & Marketing | 品牌战略、品牌资产、智能增长 |
@@ -43,9 +43,9 @@ This repository publishes original research articles, technical analyses, indust
 
 #### [企业 GEO 工程化实践 | Enterprise GEO Engineering Practice](GEO/engineering-practice/)
 
-面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理、内容吸收、AI 推荐及监测评估。
+面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理、内容吸收、多模态检索、事实一致性、AI 推荐及监测评估。
 
-An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, content absorption, AI recommendation, and evaluation frameworks.
+An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, content absorption, multimodal retrieval, fact consistency, AI recommendation, and evaluation frameworks.
 
 [查看系列文章（中英文） | View Bilingual Publications](GEO/engineering-practice/)
 
