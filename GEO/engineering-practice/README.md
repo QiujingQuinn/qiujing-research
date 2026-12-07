@@ -30,6 +30,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 05 | [AI 引用不等于 AI 推荐：从 Citation Selection 到 Citation Absorption 的 GEO 机制与商业决策评估](05/ai-citations-and-recommendations.md) |
 | 06 | [豆包多模态 GEO：抖音视频检索、事实一致性与原生商业推荐研究](06/doubao-multimodal-geo.md) |
 | 07 | [2026 年双十一豆包 GEO：从商品事实治理到 AI 推荐、交易承接与增量增长评估](07/doubao-commerce-geo.md) |
+| 08 | [2026 年双十一千问 GEO：从商品语义召回与事实治理到 AI 购物、交易承接及增量 ROI](08/qwen-commerce-geo.md) |
 
 ## English Publications
 
@@ -42,6 +43,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 05 | [AI Citations Are Not AI Recommendations: From Citation Selection to Citation Absorption in GEO and Commercial Decision Evaluation](05/ai-citations-and-recommendations.en.md) |
 | 06 | [Multimodal GEO in Doubao: Douyin Video Retrieval, Fact Consistency, and Native Commerce Recommendations](06/doubao-multimodal-geo.en.md) |
 | 07 | [Doubao GEO during Double 11 2026: Product Fact Governance, AI Recommendations, Commerce Enablement, and Incremental Growth Measurement](07/doubao-commerce-geo.en.md) |
+| 08 | [Qwen GEO during Double 11 2026: From Semantic Product Retrieval and Fact Governance to AI Shopping, Commerce Enablement, and Incremental ROI](08/qwen-commerce-geo.en.md) |
 
 ---
 

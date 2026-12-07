@@ -78,6 +78,7 @@ Research on AI shopping, product discovery, generative engine marketing, retail 
 **相关研究 | Related research:**
 
 - [2026 年双十一豆包 GEO：从商品事实治理到 AI 推荐、交易承接与增量增长评估](GEO/engineering-practice/07/doubao-commerce-geo.md) · [English](GEO/engineering-practice/07/doubao-commerce-geo.en.md)
+- [2026 年双十一千问 GEO：从商品语义召回与事实治理到 AI 购物、交易承接及增量 ROI](GEO/engineering-practice/08/qwen-commerce-geo.md) · [English](GEO/engineering-practice/08/qwen-commerce-geo.en.md)
 
 ### 04. Brand & Marketing | 品牌战略与智能营销
 
