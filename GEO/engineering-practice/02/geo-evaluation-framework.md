@@ -22,7 +22,7 @@ Aggarwal 等在 KDD 2024 的 GEO 论文中研究生成式答案中内容的可�
 
 ## 2. 评估对象与统一数据契约
 
-[企业 GEO 工程化实践（一）](enterprise-geo-engineering.md) 已提出 Entity Matrix、Claim Matrix、Evidence Matrix、Query Matrix、Channel Matrix 与 Knowledge Hub 的通用参考架构。本文不重新定义这些对象，而是在其上引入 Observation（观测记录）及标注关系。
+[企业 GEO 工程化实践（一）](../01/enterprise-geo-engineering.md) 已提出 Entity Matrix、Claim Matrix、Evidence Matrix、Query Matrix、Channel Matrix 与 Knowledge Hub 的通用参考架构。本文不重新定义这些对象，而是在其上引入 Observation（观测记录）及标注关系。
 
 ```mermaid
 flowchart TD
