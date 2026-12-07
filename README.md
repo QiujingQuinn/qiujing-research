@@ -43,9 +43,9 @@ This repository publishes original research articles, technical analyses, indust
 
 #### [企业 GEO 工程化实践 | Enterprise GEO Engineering Practice](GEO/engineering-practice/)
 
-面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理、内容吸收、多模态检索、事实一致性、AI 推荐及监测评估。
+面向企业级生成式引擎优化的持续性专业研究系列，涵盖信息检索、证据管理、知识工程、实体解析、实体治理、内容吸收、多模态检索、事实一致性、AI 推荐、商品事实治理、交易承接及增量增长评估。
 
-An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, content absorption, multimodal retrieval, fact consistency, AI recommendation, and evaluation frameworks.
+An ongoing research series on enterprise GEO engineering, knowledge infrastructure, entity governance, citation mechanisms, content absorption, multimodal retrieval, fact consistency, AI recommendation, product fact governance, commerce enablement, and incremental growth measurement.
 
 [查看系列文章（中英文） | View Bilingual Publications](GEO/engineering-practice/)
 
@@ -74,6 +74,10 @@ Research on personal agents, long-term memory, context, connectors, interoperabi
 研究 AI 购物、商品发现、生成式引擎营销（GEM）、Retail Media、智能体交易协议及全球商业生态。
 
 Research on AI shopping, product discovery, generative engine marketing, retail media, agentic commerce protocols, and global commerce ecosystems.
+
+**相关研究 | Related research:**
+
+- [2026 年双十一豆包 GEO：从商品事实治理到 AI 推荐、交易承接与增量增长评估](GEO/engineering-practice/07/doubao-commerce-geo.md) · [English](GEO/engineering-practice/07/doubao-commerce-geo.en.md)
 
 ### 04. Brand & Marketing | 品牌战略与智能营销
 
