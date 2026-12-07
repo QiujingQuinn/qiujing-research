@@ -14,7 +14,7 @@
 
 ## 1. 研究问题：从一次正确识别到持续可靠
 
-[企业 GEO 工程化实践（一）](enterprise-geo-engineering.md) 将企业 GEO 视为事实、证据与知识基础设施问题；[第二篇](geo-evaluation-framework.md) 建立了可计算、可复现的评估体系；[第三篇](geo-identity-layer.md) 进一步研究实体解析、关系绑定与身份验证。本篇不重新发明解析算法，而讨论这些识别结果如何持续维护。
+[企业 GEO 工程化实践（一）](../01/enterprise-geo-engineering.md) 将企业 GEO 视为事实、证据与知识基础设施问题；[第二篇](../02/geo-evaluation-framework.md) 建立了可计算、可复现的评估体系；[第三篇](../03/geo-identity-layer.md) 进一步研究实体解析、关系绑定与身份验证。本篇不重新发明解析算法，而讨论这些识别结果如何持续维护。
 
 Shen 等人的实体链接综述 [1] 与 BLINK [2] 关注文本提及如何与知识实体建立映射；Swoosh [3] 研究跨记录匹配与合并；Bhattacharya 与 Getoor [4] 将关系信息用于集体实体解析。它们说明身份识别不是简单的字符串统一，但不同研究的任务、输入与输出并不完全相同。
 
