@@ -65,7 +65,7 @@ Taobao's algorithm disclosure describes search intent recognition, candidate ret
 \cos(q,p)=\frac{q\cdot p}{\lVert q\rVert_2\,\lVert p\rVert_2}
 ```
 
-Here q and p are nonzero query and product vectors. This is a mathematical definition, not Qwen's ranking function. Semantic similarity cannot replace verification of hard constraints such as a budget ceiling or mandatory automatic dust collection for a specific SKU.
+Here $q$ and $p$ are nonzero query and product vectors. This is a mathematical definition, not Qwen's ranking function. Semantic similarity cannot replace verification of hard constraints such as a budget ceiling or mandatory automatic dust collection for a specific SKU.
 
 ### 3.2 List-level generative re-ranking
 
@@ -338,10 +338,26 @@ Figure 3. Prespecified evaluation workflow. Revisions inform the next test cycle
 **Difference-in-differences (DiD)**
 
 ```math
-\mathrm{DiD}=(RR_{T,1}-RR_{T,0})-(RR_{C,1}-RR_{C,0})
+\mathrm{DiD}=(\mathrm{RR}_{T,1}-\mathrm{RR}_{T,0})-(\mathrm{RR}_{C,1}-\mathrm{RR}_{C,0})
 ```
 
-Here `N_valid` is the number of valid answers; `N_rec` and `N_first` count explicit recommendations and first choices. `Q_complete` counts queries with all five prespecified valid samples; `Q_covered` counts those with at least three recommendations. `F_verified` and `F_correct` count verified key facts and their correct subset. `N_observable` counts valid answers with observable entry status; `N_usable` counts those with a usable target-SKU entry. For DiD, T and C denote treatment and control, and 0 and 1 denote pre- and post-intervention windows; RR is expressed as a proportion.
+**Variable definitions**
+
+| Symbol | Definition |
+| --- | --- |
+| $N_{\mathrm{valid}}$ | Number of valid answers |
+| $N_{\mathrm{rec}}$ | Number of answers explicitly recommending the target product |
+| $N_{\mathrm{first}}$ | Number of answers explicitly identifying the target product as the first choice |
+| $Q_{\mathrm{complete}}$ | Number of queries completing all five prespecified valid samples |
+| $Q_{\mathrm{covered}}$ | Number of those queries with at least three explicit recommendations |
+| $F_{\mathrm{verified}}$ | Total number of verified key facts |
+| $F_{\mathrm{correct}}$ | Number of verified key facts that are correct |
+| $N_{\mathrm{observable}}$ | Number of valid answers with observable commerce entry status |
+| $N_{\mathrm{usable}}$ | Number of those answers displaying a usable target-SKU commerce entry |
+| $T$ | Treatment group |
+| $C$ | Control group |
+| $0,1$ | Pre-intervention and post-intervention windows |
+| $\mathrm{RR}$ | Explicit recommendation rate, expressed as a proportion |
 
 A zero denominator returns N/A, not zero. Report completed queries relative to planned queries alongside QC to avoid inflated coverage from missing sampling. Do not select extra runs retrospectively; use only prespecified rounds. Count unverifiable claims separately for FA and report serious safety or compliance errors separately. CE measures entry availability, not clicks or orders. The 3/5 threshold and 30×5 design are pilot parameters, not guarantees of statistical power.
 
@@ -520,9 +536,22 @@ C=R_{\mathrm{net}}-\sum_{i=1}^{m} V_i
 \mathrm{ROI}_{\mathrm{GEO}}=\frac{\Delta C-K}{K},\quad K>0
 ```
 
-Here `R_net` is net sales revenue, `V_i` is the i-th of m variable cost categories, `C_obs` and `C_cf` are observed and counterfactual contribution, and K is incremental project cost.
+**Variable definitions**
 
-C denotes contribution before project cost. Net sales revenue should exclude refunds, discounts, and similar adjustments under a consistent accounting definition. Variable costs include goods, fulfillment, platform/payment fees, and after-sales service; do not deduct project costs twice. Incremental contribution is the difference between observed contribution and a credible counterfactual, and may be negative. ROI requires a positive project cost.
+| Symbol | Definition |
+| --- | --- |
+| $C$ | Contribution before project cost (distinct from the control-group label in DiD) |
+| $R_{\mathrm{net}}$ | Net sales revenue |
+| $m$ | Number of variable cost categories |
+| $i$ | Variable cost category index |
+| $V_i$ | Variable cost in category $i$ |
+| $C_{\mathrm{obs}}$ | Observed contribution |
+| $C_{\mathrm{cf}}$ | Counterfactual contribution |
+| $\Delta C$ | Incremental contribution, which may be negative |
+| $K$ | Incremental project cost, which must be positive to calculate ROI |
+| $\mathrm{ROI}_{\mathrm{GEO}}$ | Incremental GEO return on investment |
+
+$C$ denotes contribution before project cost. Net sales revenue should exclude refunds, discounts, and similar adjustments under a consistent accounting definition. Variable costs include goods, fulfillment, platform/payment fees, and after-sales service; do not deduct project costs twice. Incremental contribution is the difference between observed contribution and a credible counterfactual, and may be negative. ROI requires a positive project cost.
 
 | Simulated item | Amount (RMB) |
 | :--- | ---: |
@@ -536,7 +565,7 @@ C denotes contribution before project cost. Net sales revenue should exclude ref
 
 Contribution before project cost is RMB 30,000. The following scenarios assume different incremental contribution shares and the same unit contribution for incremental and overall orders. They are sensitivity analysis, not actual attribution estimates.
 
-For this sensitivity analysis only, let s denote the assumed incremental share of contribution C.
+For this sensitivity analysis only, let $s$ denote the assumed incremental share of contribution $C$.
 
 ```math
 \Delta C=sC,\qquad \mathrm{ROI}_{\mathrm{GEO}}=\frac{sC-K}{K}
@@ -550,7 +579,7 @@ For this sensitivity analysis only, let s denote the assumed incremental share o
 
 Break-even incremental contribution is RMB 15,000, corresponding to a 50% contribution share under these assumptions. Real experiments can yield negative incrementality or more complex cost structures; the share model cannot replace a counterfactual estimate. The ROI function accepts signed incremental contribution rather than restricting it to positive effects. Account after refunds mature, considering promotional subsidies, displacement of advertising, and inventory changes.
 
-The break-even condition is as follows (the share formula applies only for positive contribution C in the sensitivity model).
+The break-even condition is as follows (the share formula applies only for positive contribution $C$ in the sensitivity model). The subscript $\mathrm{BE}$ denotes the break-even point.
 
 ```math
 \Delta C_{\mathrm{BE}}=K,\qquad s_{\mathrm{BE}}=\frac{K}{C}=\frac{15000}{30000}=0.50
