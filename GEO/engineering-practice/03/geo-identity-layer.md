@@ -14,7 +14,7 @@
 
 ## 1. 研究问题：被提到的品牌是否就是目标实体？
 
-[企业 GEO 工程化实践（一）](enterprise-geo-engineering.md) 从 Entity、Claim、Evidence、Query、Channel 和 Knowledge Hub 的关系出发讨论可信信息基础设施；[企业 GEO 工程化实践（二）](geo-evaluation-framework.md) 则建立可见性、准确性、引用、覆盖、稳定性和时效性的评估口径。本文继续研究两者共享的前提：如何识别事实所属的对象，并验证其关系。
+[企业 GEO 工程化实践（一）](../01/enterprise-geo-engineering.md) 从 Entity、Claim、Evidence、Query、Channel 和 Knowledge Hub 的关系出发讨论可信信息基础设施；[企业 GEO 工程化实践（二）](../02/geo-evaluation-framework.md) 则建立可见性、准确性、引用、覆盖、稳定性和时效性的评估口径。本文继续研究两者共享的前提：如何识别事实所属的对象，并验证其关系。
 
 例如，虚构品牌 A 使用由公司 B 持有的商标，公司 C 在市场 M1 负责运营，公司 D 负责某产品版本的制造。如果生成式答案说“品牌 A 由公司 D 所有并运营”，名称可能全部真实，但关系并不因此成立。制造、运营、商标权属和品牌所有权需要分别证明。该类错误不同于凭空虚构实体，而属于对象或关系的错误绑定（Entity / Relation Misbinding）。
 
