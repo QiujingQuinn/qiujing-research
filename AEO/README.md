@@ -46,16 +46,21 @@ AEO is used here as a research working definition, distinct from Answer Engine O
 
 ## Research Principles | 研究原则
 
-- 证据驱动 / Evidence-driven research
-- 技术严谨 / Technical rigor
-- 可复现性 / Reproducibility
-- 研究透明性 / Research transparency
-- 独立思考 / Independent thinking
-- 商业应用价值 / Business relevance
+[查看文库研究原则 | Research Principles of Qiujing Research](../README.md#research-principles--研究原则)
 
 本系列持续更新，文章索引以实际发布的研究成果为准。
 
 This series is continuously updated. The publication index reflects published research only.
+
+---
+
+## Citation | 研究引用
+
+引用具体文章时，请注明作者、文章标题、发布日期（如已核实）及原文链接。
+
+When citing an individual article, include the author, article title, publication date (where verified), and original URL.
+
+[文库引用元数据 | Collection Citation Metadata](../CITATION.cff)
 
 ---
 
@@ -67,4 +72,4 @@ This series is continuously updated. The publication index reflects published re
 
 ---
 
-Copyright © 2026 Quinn (秋鲸). All Rights Reserved.
+Copyright © 2026 秋鲸 Quinn. All Rights Reserved.
