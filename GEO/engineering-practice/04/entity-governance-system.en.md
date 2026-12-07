@@ -12,7 +12,7 @@ Entity resolution (ER) and entity linking (EL) help identify the real-world obje
 
 ## 1. Research problem: From correct identification to sustained reliability
 
-[Enterprise GEO Engineering Practice (I)](enterprise-geo-engineering.en.md) frames GEO as a problem of facts, evidence, and knowledge infrastructure. [Part II](geo-evaluation-framework.en.md) develops computable and reproducible evaluation, while [Part III](geo-identity-layer.en.md) addresses entity resolution, relation binding, and identity validation. This article focuses on maintaining those results rather than proposing another resolution algorithm.
+[Enterprise GEO Engineering Practice (I)](../01/enterprise-geo-engineering.en.md) frames GEO as a problem of facts, evidence, and knowledge infrastructure. [Part II](../02/geo-evaluation-framework.en.md) develops computable and reproducible evaluation, while [Part III](../03/geo-identity-layer.en.md) addresses entity resolution, relation binding, and identity validation. This article focuses on maintaining those results rather than proposing another resolution algorithm.
 
 The entity linking survey by Shen et al. [1] and BLINK [2] address mappings from textual mentions to knowledge entities. Swoosh [3] studies cross-record matching and merging; Bhattacharya and Getoor [4] incorporate relationships into collective entity resolution. Together, these works illustrate why identity involves more than string normalization, although their tasks, inputs, and outputs differ.
 
