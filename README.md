@@ -6,37 +6,39 @@
 
 ## About | 关于文库
 
-秋鲸研究文库由秋鲸（Quinn）持续维护，收录个人原创研究文章、技术机制分析、产业观察及专题研究报告，关注人工智能如何重构信息发现、品牌认知、商业决策与交易体系。
+秋鲸研究文库由秋鲸（Quinn）持续维护，收录个人原创研究文章、技术机制分析、产业观察、专题研究报告及公开研究框架与实验设计索引，关注人工智能如何重构信息发现、品牌认知、商业决策与交易体系。
 
-Qiujing Research is a public research collection maintained by Quinn. It brings together original research articles, technical analyses, industry observations, and research reports on how AI reshapes information discovery, brand perception, commercial decisions, and transactions.
+Qiujing Research is a public research collection maintained by Quinn. It brings together original research articles, technical analyses, industry observations, research reports, and indexes of published research frameworks and experimental designs on how AI reshapes information discovery, brand perception, commercial decisions, and transactions.
 
 ## Publications | 研究文章索引
 
-已发表文章按系列组织，提供中文与英文版本。
+已发表研究按核心研究对象归类，提供中文与英文版本。
 
-Published articles are organized by series and available in Chinese and English.
+Published research is organized by its primary research question and available in Chinese and English.
 
-| 研究系列 / Research Series | 研究内容 / Focus |
+| 研究方向 / Research Area | 研究内容 / Focus |
 | :--- | :--- |
-| [企业 GEO 工程化实践 / Enterprise GEO Engineering Practice](GEO/engineering-practice/) | 信息检索、知识工程、信源引用、实体治理、多模态检索、商业推荐与评估 / Retrieval, knowledge engineering, citations, entity governance, multimodal retrieval, commerce recommendations, and evaluation |
-| [AEO 研究 / Agent Ecosystem Optimization Research](AEO/) | 个人智能体、长期记忆、连接器、能力调用与企业生态适配 / Personal agents, memory, connectors, capability invocation, and enterprise adaptation |
+| [GEO / 生成式引擎优化](GEO/README.md) | 信息检索、知识工程、信源引用、实体治理、多模态检索及评估 / Retrieval, knowledge engineering, citations, entity governance, multimodal retrieval and evaluation |
+| [AEO / 智能体生态优化](AEO/README.md) | 个人智能体、长期记忆、连接器、能力调用与企业生态适配 / Personal agents, memory, connectors, capability invocation and enterprise adaptation |
+| [Agentic Commerce / AI 购物与智能体商业](Agentic-Commerce/README.md) | 商品发现、商业推荐、交易承接与增量评价 / Product discovery, commercial recommendations, commerce enablement and incrementality |
 
-### Agentic Commerce | 智能体商业专题
+## Research Assets | 研究资产
 
-以下文章归属企业 GEO 工程化实践系列，亦可按智能体商业专题阅读。
+| 研究资产 / Asset | 内容 / Scope |
+| :--- | :--- |
+| [Frameworks / 研究框架](Frameworks/README.md) | 已公开研究模型、工程参考架构及其验证状态 / Published research models, engineering reference architectures and validation status |
+| [Experiments / 实验研究](Experiments/README.md) | 已公开实验设计、观察与模拟算例索引 / Index of published protocols, observations and synthetic examples |
 
-The following articles belong to the enterprise GEO engineering series and are also relevant to agentic commerce.
+研究资产通过链接指向原始文章，避免重复版本。实验设计与模拟算例不等同于实证研究结果。
 
-- 2026 年双十一豆包 GEO / Doubao GEO during Double 11 2026 — [中文](GEO/engineering-practice/07/doubao-commerce-geo.md) · [English](GEO/engineering-practice/07/doubao-commerce-geo.en.md)
-- 2026 年双十一千问 GEO / Qwen GEO during Double 11 2026 — [中文](GEO/engineering-practice/08/qwen-commerce-geo.md) · [English](GEO/engineering-practice/08/qwen-commerce-geo.en.md)
+Research assets link to their source articles to avoid duplicate versions. Experimental designs and simulations are not empirical findings.
 
 ## Research Areas | 研究领域
 
 | 研究领域 | Research Area |
 | :--- | :--- |
 | 生成式引擎优化与企业 GEO 工程化、落地应用 | Generative Engine Optimization (GEO), engineering and implementation |
-| 智能体生态优化 | Agent Ecosystem Optimization (AEO) |
-| 个人智能体、长期记忆与能力互操作 | Personal agents, long-term memory, and interoperability |
+| 智能体生态优化、个人智能体与长期记忆 | Agent Ecosystem Optimization (AEO), personal agents and long-term memory |
 | AI 购物与智能体商业 | AI shopping and Agentic Commerce |
 | 品牌战略与智能增长 | Brand Strategy and Intelligent Growth |
 | 全球 AI 产业与平台生态 | Global AI Industry and Ecosystems |

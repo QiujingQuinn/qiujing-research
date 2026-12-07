@@ -35,7 +35,7 @@
 
 全球数据提供趋势背景，而不是中国平台份额估计。Adobe 报告显示，2025 年 11—12 月美国零售网站来自生成式 AI 的引荐流量同比增长 693.4% [1]。Gartner 2025 年 6—7 月对 377 名美国消费者的调查（2026 年公布）中，31% 表示 AI 摘要增加了研究时间，16% 表示减少 [2]；2026 年 8 月对 1,004 人的调查中，34% 表示非常或极其愿意使用 AI 获取节日礼品建议 [3]。引荐流量、主观意愿及交易增量不能换算为彼此。
 
-本文延续[第一篇的 Claim–Evidence 知识工程](../01/enterprise-geo-engineering.md)、[第二篇的可计算评估](../02/geo-evaluation-framework.md)、[第三篇的 GEO Identity Layer](../03/geo-identity-layer.md)、[第四篇的实体治理](../04/entity-governance-system.md)、[第五篇 CAMR](../05/ai-citations-and-recommendations.md)及[第六篇 MFC](../06/doubao-multimodal-geo.md)。本文新增的是 Offer 时效、购买承接和商业增量的测量接口，不重新定义既有模型。
+本文延续[第一篇的 Claim–Evidence 知识工程](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇的可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇的 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇的实体治理](../../GEO/engineering-practice/04/entity-governance-system.md)、[第五篇 CAMR](../../GEO/engineering-practice/05/ai-citations-and-recommendations.md)及[第六篇 MFC](../../GEO/engineering-practice/06/doubao-multimodal-geo.md)。本文新增的是 Offer 时效、购买承接和商业增量的测量接口，不重新定义既有模型。
 
 ## 2、2026 双十一：平台事实、产品观察与经营数据
 
@@ -602,7 +602,7 @@ graph TD
 
 各假设的预期方向不等于已验证结果；须先定义效应量、抽样规模、主要指标和分析窗口，并报告失败、污染和不确定性。推荐率上升而事实准确率下降时，不应认定为合格优化。
 
-随着 Personal Agent 与 Agentic Commerce 发展，商品知识治理可以扩展到 Offer 查询、服务能力、授权操作、订单及退款状态等机器可用信息。但“AI 推荐商品”与“Agent 受托执行交易”是两类不同能力；后者需要可用接口、用户授权、安全确认及可审计状态。可参见本研究文库的 [AEO 与 Personal Agent 研究](../../../AEO/01/geo-to-aeo-personal-agents.md)。本文不假定豆包已具备任意商品的自主交易能力。
+随着 Personal Agent 与 Agentic Commerce 发展，商品知识治理可以扩展到 Offer 查询、服务能力、授权操作、订单及退款状态等机器可用信息。但“AI 推荐商品”与“Agent 受托执行交易”是两类不同能力；后者需要可用接口、用户授权、安全确认及可审计状态。可参见本研究文库的 [AEO 与 Personal Agent 研究](../../AEO/01/geo-to-aeo-personal-agents.md)。本文不假定豆包已具备任意商品的自主交易能力。
 
 ## 15、结论：GEO 的商业价值来自可验证的系统能力
 

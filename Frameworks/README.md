@@ -1,0 +1,23 @@
+# Frameworks | 公开研究框架
+
+作者 / Author：秋鲸 Quinn
+
+本目录索引已公开文章中的研究模型、综合框架与工程参考架构；术语、定义、公式及适用范围以原文为准。框架引用既有研究的部分不作为作者原创理论主张。下表为研究资产索引，不是行业标准或平台内部架构说明。
+
+This index identifies research models, synthesized frameworks and engineering reference architectures in published articles. Original articles are authoritative for definitions, formulas and scope. Prior work remains attributed to its sources. The index does not imply industry standardization or access to platform internals.
+
+| 框架 / Framework | 类型 / Type | 研究范围 / Scope | 验证状态 / Validation | 原文 / Source |
+| :--- | :--- | :--- | :--- | :--- |
+| Claim–Evidence / Knowledge Hub | 综合工程参考架构 / Engineering reference architecture | 知识、事实、证据与治理中心 / Knowledge, claims, evidence and governance hub | 工程设计、合成示例 / Design and synthetic examples | [中文](../GEO/engineering-practice/01/enterprise-geo-engineering.md) · [English](../GEO/engineering-practice/01/enterprise-geo-engineering.en.md) |
+| GEO Evaluation Framework | 工程评估框架 / Engineering evaluation framework | 六维评估与测量治理 / Six-dimensional evaluation and measurement governance | 尚无真实跨平台对照结果 / No reported real cross-platform comparison | [中文](../GEO/engineering-practice/02/geo-evaluation-framework.md) · [English](../GEO/engineering-practice/02/geo-evaluation-framework.en.md) |
+| GEO Identity Layer | 工程参考架构 / Engineering reference architecture | 身份识别、实体关系与验证 / Identity, entity relations and verification | 工程设计、合成示例 / Design and synthetic examples | [中文](../GEO/engineering-practice/03/geo-identity-layer.md) · [English](../GEO/engineering-practice/03/geo-identity-layer.en.md) |
+| Entity Governance System | 工程参考架构 / Engineering reference architecture | 双时态关系与持续治理 / Bitemporal relations and continuous governance | 合成案例与代码 / Synthetic case and code | [中文](../GEO/engineering-practice/04/entity-governance-system.md) · [English](../GEO/engineering-practice/04/entity-governance-system.en.md) |
+| CAMR | 研究模型 / Research model | 引用、吸收、提及与推荐 / Citation, absorption, mention and recommendation | 待实证验证 / Empirical validation pending | [中文](../GEO/engineering-practice/05/ai-citations-and-recommendations.md) · [English](../GEO/engineering-practice/05/ai-citations-and-recommendations.en.md) |
+| M-GEO / MFC | 分析架构及研究模型 / Analytical architecture and research model | 多模态 GEO 与事实一致性 / Multimodal GEO and fact consistency | 未新增平台对照数据 / No new controlled platform data | [中文](../GEO/engineering-practice/06/doubao-multimodal-geo.md) · [English](../GEO/engineering-practice/06/doubao-multimodal-geo.en.md) |
+| 六维可服务性模型 / Six-dimensional serviceability model | 分析框架 / Analytical framework | 智能体任务与企业服务能力 / Agent tasks and enterprise serviceability | 待验证 / Validation pending | [中文](../AEO/01/geo-to-aeo-personal-agents.md) · [English](../AEO/01/geo-to-aeo-personal-agents.en.md) |
+| ACPM | 研究模型 / Research model | Agent 商业路径成熟度 / Agent commerce path maturity | 待标准化实验验证 / Standardized validation pending | [中文](../AEO/02/doubao-xiaodou-aeo.md) · [English](../AEO/02/doubao-xiaodou-aeo.en.md) |
+| ECT | 研究模型 / Research model | 生态能力转化 / Ecosystem capability transformation | 探索性研究，待完整统计验证 / Exploratory; formal statistical validation pending | [中文](../AEO/03/wechat-xiaowei-aeo.md) · [English](../AEO/03/wechat-xiaowei-aeo.en.md) |
+| 八阶段商家侧 GEO 诊断框架 / Eight-stage merchant-side GEO diagnostic framework | 工程诊断框架 / Engineering diagnostic framework | 商品治理、推荐与增量 / Product governance, recommendation and incrementality | 未新增真实商家对照数据 / No new controlled merchant data | [中文](../Agentic-Commerce/01/doubao-commerce-geo.md) · [English](../Agentic-Commerce/01/doubao-commerce-geo.en.md) |
+| 八阶段框架的千问适配 / Qwen adaptation of the eight-stage framework | 框架应用 / Framework application | 商品语义召回、交易约束及归因 / Semantic retrieval, commerce constraints and attribution | 未新增原生对照实验 / No new native controlled experiment | [中文](../Agentic-Commerce/02/qwen-commerce-geo.md) · [English](../Agentic-Commerce/02/qwen-commerce-geo.en.md) |
+
+[实验研究 / Experiments](../Experiments/README.md) · [研究文库 / Research Collection](../README.md) · [著作权声明 / Copyright](../COPYRIGHT.md)

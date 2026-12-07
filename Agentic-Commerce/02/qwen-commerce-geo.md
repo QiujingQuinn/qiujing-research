@@ -6,7 +6,7 @@
 
 ## 摘要
 
-千问 App 与淘宝天猫的商品及交易体系连接，为生成式引擎优化（Generative Engine Optimization，GEO）提供了不同于网页引用的研究场景。2026 年双十一是观察商品发现、自然语言约束、商品比较、交易服务及商家经营 Agent 的一个时间窗口。本文结合平台公开资料、淘宝搜索与推荐技术研究、生成式搜索引用研究，沿用企业 GEO 工程化实践系列的 Claim–Evidence、实体治理、CAMR 与多模态事实一致性（MFC）研究基础，将第七篇的商品治理及增量测量框架适配至千问×淘宝场景。
+千问 App 与淘宝天猫的商品及交易体系连接，为生成式引擎优化（Generative Engine Optimization，GEO）提供了不同于网页引用的研究场景。2026 年双十一是观察商品发现、自然语言约束、商品比较、交易服务及商家经营 Agent 的一个时间窗口。本文结合平台公开资料、淘宝搜索与推荐技术研究、生成式搜索引用研究，沿用企业 GEO 工程化实践系列的 Claim–Evidence、实体治理、CAMR 与多模态事实一致性（MFC）研究基础，将豆包双十一 GEO 研究的商品治理及增量测量框架适配至千问×淘宝场景。
 
 本文重点研究三个问题：如何管理商品实体与动态交易 Offer，使复杂购买需求得到准确表达和匹配；如何在无法观察完整内部候选集的条件下评价 AI 推荐；如何区分渠道归因、广告效果、经营 Agent 效率与自然推荐带来的因果增量。研究提供八阶段诊断框架、SKU 事实档案、分层 Query 基准、对照实验设计、指标及可执行 Python 示例。本文属于公开资料分析与工程方法研究，未采集新的千问原生对照实验或真实商家订单数据；模拟结果仅验证计算逻辑，不证明实际收益。
 
@@ -27,7 +27,7 @@
 
 “左右”不是严格上限，“最好支持”也不是必选项。应记录原始措辞，将硬约束、软偏好与交易约束分开，并在需要时由用户澄清。该 Query 是假设示例，不是平台实测。
 
-本文延续[第一篇 Claim–Evidence 与 RAG](../01/enterprise-geo-engineering.md)、[第二篇可计算评估](../02/geo-evaluation-framework.md)、[第三篇 GEO Identity Layer](../03/geo-identity-layer.md)、[第四篇 Entity Governance](../04/entity-governance-system.md)、[第五篇 CAMR](../05/ai-citations-and-recommendations.md)、[第六篇 MFC](../06/doubao-multimodal-geo.md)与[第七篇豆包商业 GEO](../07/doubao-commerce-geo.md)。本文的增量是千问与货架电商生态下的技术证据、SKU/Offer 约束、屏幕上下文与经营归因研究，而不是另造一套互不兼容的通用指标。
+本文延续[第一篇 Claim–Evidence 与 RAG](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇 Entity Governance](../../GEO/engineering-practice/04/entity-governance-system.md)、[第五篇 CAMR](../../GEO/engineering-practice/05/ai-citations-and-recommendations.md)、[第六篇 MFC](../../GEO/engineering-practice/06/doubao-multimodal-geo.md)与[豆包双十一 GEO 研究](../01/doubao-commerce-geo.md)。本文的增量是千问与货架电商生态下的技术证据、SKU/Offer 约束、屏幕上下文与经营归因研究，而不是另造一套互不兼容的通用指标。
 
 ## 2、2026 双十一：平台能力与统计口径
 
@@ -87,7 +87,7 @@ Bagga 等的 E-GEO 研究提供长文本购买 Query 与相关商品的公开测
 
 ## 4、八阶段商家侧诊断模型
 
-沿用第七篇的分析思路，以下是商家侧的诊断层，而非平台内部流水线。阶段可能并行、回溯或不可观察，交易卡也可独立于文本推荐出现。
+沿用豆包双十一 GEO 研究的分析思路，以下是商家侧的诊断层，而非平台内部流水线。阶段可能并行、回溯或不可观察，交易卡也可独立于文本推荐出现。
 
 ```mermaid
 flowchart TD
@@ -593,7 +593,7 @@ $C$ 是项目成本前的经营贡献；净销售收入应扣除退款、折让�
 | 本文关注入口 | 千问 App、淘宝助手、屏幕辅助 | 对话、商品卡、内容及直播 |
 | 治理重点 | SKU、Offer、参数、比较 | SKU、Offer、视频事实、直播 |
 | 公共方法 | 商品事实、需求匹配、明确推荐与交易承接 | 商品事实、需求匹配、明确推荐与交易承接 |
-| 商业归因 | 核实实际后台来源及订单数据 | 第七篇所述公开报道；核实实际后台字段 |
+| 商业归因 | 核实实际后台来源及订单数据 | 豆包双十一 GEO 研究所述公开报道；核实实际后台字段 |
 
 上述是研究侧的重点区别，不是两个平台能力的穷尽列表或算法对照表。不能迁移直播阈值、广告费率、数据字段或推荐权重。两篇文章共享治理与测量口径，平台差异应由同条件实验识别，而非生态叙事决定。
 

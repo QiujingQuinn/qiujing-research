@@ -44,6 +44,12 @@ AEO is used here as a research working definition, distinct from Answer Engine O
 - Task-level Measurement and Evaluation
 - Authorization, Safety and Governance
 
+## Related Research | 关联研究
+
+[生成式引擎优化 / GEO](../GEO/README.md) · [AI 购物与智能体商业 / Agentic Commerce](../Agentic-Commerce/README.md)
+
+[研究框架 / Frameworks](../Frameworks/README.md) · [实验研究 / Experiments](../Experiments/README.md)
+
 ## Research Principles | 研究原则
 
 [查看文库研究原则 | Research Principles of Qiujing Research](../README.md#research-principles--研究原则)
