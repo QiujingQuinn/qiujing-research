@@ -1,4 +1,3 @@
-
 # 企业 GEO 工程化实践
 
 **Enterprise GEO Engineering Practice**
@@ -66,12 +65,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 
 ## Research Principles | 研究原则
 
-- 证据驱动 / Evidence-driven research
-- 技术严谨 / Technical rigor
-- 可复现性 / Reproducibility
-- 研究透明性 / Research transparency
-- 独立思考 / Independent thinking
-- 商业应用价值 / Business relevance
+[查看文库研究原则 | Research Principles of Qiujing Research](../../README.md#research-principles--研究原则)
 
 本系列持续更新，文章索引以实际发布的研究成果为准。
 
@@ -81,19 +75,23 @@ This series is continuously updated. The publication index reflects published re
 
 ## Citation | 研究引用
 
-引用本系列研究文章时，请注明作者、文章标题、发布日期及原文链接。
+引用本系列研究文章时，请注明作者、文章标题、发布日期（如已核实）及原文链接。
 
-When citing this research, please include the author's name, article title, publication date, and original URL.
+When citing this research, please include the author's name, article title, publication date (where verified), and original URL.
 
 - Author: 秋鲸 Quinn
 - Series: Enterprise GEO Engineering Practice
 - Repository: Qiujing Research
+
+[文库引用元数据 | Collection Citation Metadata](../../CITATION.cff)
 
 ---
 
 [返回研究文库 | Back to Qiujing Research](../../README.md)
 
 [作者主页 | Author Profile](https://github.com/QiujingQuinn)
+
+[著作权声明 | Copyright Notice](../../COPYRIGHT.md)
 
 ---
 
