@@ -12,7 +12,7 @@ Visibility measurement in enterprise generative engine optimization (GEO) rests 
 
 ## 1. Research problem: Is the mentioned brand the intended entity?
 
-[Enterprise GEO Engineering Practice (I)](enterprise-geo-engineering.en.md) describes trustworthy information infrastructure through entities, claims, evidence, queries, channels, and a Knowledge Hub. [Enterprise GEO Engineering Practice (II)](geo-evaluation-framework.en.md) defines measures for visibility, accuracy, citation, coverage, stability, and freshness. This article addresses a prerequisite shared by both: determining the objects to which facts belong and validating their relationships.
+[Enterprise GEO Engineering Practice (I)](../01/enterprise-geo-engineering.en.md) describes trustworthy information infrastructure through entities, claims, evidence, queries, channels, and a Knowledge Hub. [Enterprise GEO Engineering Practice (II)](../02/geo-evaluation-framework.en.md) defines measures for visibility, accuracy, citation, coverage, stability, and freshness. This article addresses a prerequisite shared by both: determining the objects to which facts belong and validating their relationships.
 
 Suppose fictional Brand A uses a trademark held by Company B, Company C operates it in market M1, and Company D manufactures a particular product version. A generative answer that states “Brand A is owned and operated by Company D” may contain entirely real names without expressing a true relationship. Manufacturing, operation, trademark rights, and brand ownership need separate evidence. Unlike fabrication of a nonexistent entity, this error is a case of entity or relation misbinding.
 
