@@ -29,9 +29,9 @@ Research on how AI participates in product discovery, demand matching, compariso
 - 交易承接、服务可用性与履约 / Commerce enablement, service availability and fulfillment
 - 商业归因及增量评价 / Commercial attribution and incrementality
 
-以上两篇研究延续企业 GEO 工程化实践的公开研究基础；文章所列模拟算例与待验证实验方案不代表实际商业增量。
+以上两篇研究延续[企业 GEO 工程化实践](../GEO/engineering-practice/README.md)及[生成式 AI 检索与推荐机制研究](../GEO/retrieval-and-recommendation/README.md)的公开研究基础；文章所列模拟算例与待验证实验方案不代表实际商业增量。
 
-Both studies build on the published enterprise GEO engineering research. Simulations and proposed experiments are not evidence of realized commercial incrementality.
+Both studies build on the published enterprise GEO engineering and generative AI retrieval and recommendation research. Simulations and proposed experiments are not evidence of realized commercial incrementality.
 
 ## Related Research | 关联研究
 

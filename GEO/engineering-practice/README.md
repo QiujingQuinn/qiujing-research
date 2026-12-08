@@ -26,8 +26,6 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [企业 GEO 工程化实践（二）：如何建立可计算、可复现的 GEO 评估体系](02/geo-evaluation-framework.md) |
 | 03 | [企业 GEO 工程化实践（三）：从 Entity Resolution 到 GEO Identity Layer](03/geo-identity-layer.md) |
 | 04 | [企业 GEO 工程化实践（四）：品牌如何搭建可长期维护的 Entity Governance System](04/entity-governance-system.md) |
-| 05 | [AI 引用不等于 AI 推荐：从 Citation Selection 到 Citation Absorption 的 GEO 机制与商业决策评估](05/ai-citations-and-recommendations.md) |
-| 06 | [豆包多模态 GEO：抖音视频检索、事实一致性与原生商业推荐研究](06/doubao-multimodal-geo.md) |
 
 ## English Publications
 
@@ -37,8 +35,6 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [Enterprise GEO Engineering Practice (II): Building a Computable and Reproducible GEO Evaluation Framework](02/geo-evaluation-framework.en.md) |
 | 03 | [Enterprise GEO Engineering Practice (III): From Entity Resolution to the GEO Identity Layer](03/geo-identity-layer.en.md) |
 | 04 | [Enterprise GEO Engineering Practice (IV): Building a Sustainable Entity Governance System for Brands](04/entity-governance-system.en.md) |
-| 05 | [AI Citations Are Not AI Recommendations: From Citation Selection to Citation Absorption in GEO and Commercial Decision Evaluation](05/ai-citations-and-recommendations.en.md) |
-| 06 | [Multimodal GEO in Doubao: Douyin Video Retrieval, Fact Consistency, and Native Commerce Recommendations](06/doubao-multimodal-geo.en.md) |
 
 ---
 
@@ -53,11 +49,12 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 - Entity Resolution and Entity Linking
 - GEO Identity Layer
 - Entity Governance
-- Citation Absorption and Recommendation Evaluation (CAMR)
-- Multimodal GEO and Video Retrieval
-- Multimodal Fact Consistency (MFC)
 
 ## Related Research | 关联研究
+
+引用吸收、AI 推荐与多模态检索研究归入 [生成式 AI 检索与推荐机制研究](../retrieval-and-recommendation/README.md)。
+
+Citation absorption, AI recommendation, and multimodal retrieval are covered in [Generative AI Retrieval & Recommendation Research](../retrieval-and-recommendation/README.md).
 
 商品发现、AI 购物、交易承接及增量归因相关研究已独立归入 [AI 购物与智能体商业研究 | AI Shopping & Agentic Commerce Research](../../Agentic-Commerce/README.md)。
 

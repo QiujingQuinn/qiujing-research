@@ -85,7 +85,7 @@ graph TD
 
 ### 1.4 研究问题与研究体系
 
-本文延续[企业 GEO 工程化实践（一）](../01/enterprise-geo-engineering.md)的 Claim–Evidence 关系、[第二篇](../02/geo-evaluation-framework.md)的可计算评估、[第三篇](../03/geo-identity-layer.md)与[第四篇](../04/entity-governance-system.md)的实体解析及治理，以及[第五篇 CAMR](../05/ai-citations-and-recommendations.md)对引用、吸收、提及、推荐的区分。多模态研究的新增问题是：一、不同视听模态如何表达及支持事实；二、内容理解与独立检索是否可以通过外部实验区分；三、动态商品、门店及直播入口如何独立评价。本文末尾讨论与 [AEO 研究](../../../AEO/01/geo-to-aeo-personal-agents.md)的衔接，不将智能体执行等同于 GEO 可见性。
+本文延续[企业 GEO 工程化实践（一）](../../engineering-practice/01/enterprise-geo-engineering.md)的 Claim–Evidence 关系、[第二篇](../../engineering-practice/02/geo-evaluation-framework.md)的可计算评估、[第三篇](../../engineering-practice/03/geo-identity-layer.md)与[第四篇](../../engineering-practice/04/entity-governance-system.md)的实体解析及治理，以及[CAMR 引用与推荐机制研究](../01/ai-citations-and-recommendations.md)对引用、吸收、提及、推荐的区分。多模态研究的新增问题是：一、不同视听模态如何表达及支持事实；二、内容理解与独立检索是否可以通过外部实验区分；三、动态商品、门店及直播入口如何独立评价。本文末尾讨论与 [AEO 研究](../../../AEO/01/geo-to-aeo-personal-agents.md)的衔接，不将智能体执行等同于 GEO 可见性。
 
 ---
 

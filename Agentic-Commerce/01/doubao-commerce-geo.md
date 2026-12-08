@@ -35,7 +35,7 @@
 
 全球数据提供趋势背景，而不是中国平台份额估计。Adobe 报告显示，2025 年 11—12 月美国零售网站来自生成式 AI 的引荐流量同比增长 693.4% [1]。Gartner 2025 年 6—7 月对 377 名美国消费者的调查（2026 年公布）中，31% 表示 AI 摘要增加了研究时间，16% 表示减少 [2]；2026 年 8 月对 1,004 人的调查中，34% 表示非常或极其愿意使用 AI 获取节日礼品建议 [3]。引荐流量、主观意愿及交易增量不能换算为彼此。
 
-本文延续[第一篇的 Claim–Evidence 知识工程](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇的可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇的 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇的实体治理](../../GEO/engineering-practice/04/entity-governance-system.md)、[第五篇 CAMR](../../GEO/engineering-practice/05/ai-citations-and-recommendations.md)及[第六篇 MFC](../../GEO/engineering-practice/06/doubao-multimodal-geo.md)。本文新增的是 Offer 时效、购买承接和商业增量的测量接口，不重新定义既有模型。
+本文延续[第一篇的 Claim–Evidence 知识工程](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇的可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇的 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇的实体治理](../../GEO/engineering-practice/04/entity-governance-system.md)、[CAMR 引用与推荐机制研究](../../GEO/retrieval-and-recommendation/01/ai-citations-and-recommendations.md)及[多模态 GEO 与 MFC 研究](../../GEO/retrieval-and-recommendation/02/doubao-multimodal-geo.md)。本文新增的是 Offer 时效、购买承接和商业增量的测量接口，不重新定义既有模型。
 
 ## 2、2026 双十一：平台事实、产品观察与经营数据
 
@@ -162,7 +162,7 @@ graph TD
 
 ## 6、商品事实治理：实体、SKU、Offer 与证据
 
-品牌、产品系列、型号、销售 SKU 与交易 Offer 必须分离。同一型号可能有多个 SKU，同一 SKU 也可能有多个入口的 Offer。稳定事实并非永久不变，型号修订时仍需重新核验；动态事实必须包含观测时间、有效时间及适用条件。此设计与第四篇的双时态治理和第六篇的 MFC 一致。
+品牌、产品系列、型号、销售 SKU 与交易 Offer 必须分离。同一型号可能有多个 SKU，同一 SKU 也可能有多个入口的 Offer。稳定事实并非永久不变，型号修订时仍需重新核验；动态事实必须包含观测时间、有效时间及适用条件。此设计与第四篇的双时态治理和多模态 GEO 研究中的 MFC 一致。
 
 | 对象 | 关键字段 | 维护责任 |
 | :--- | :--- | :--- |

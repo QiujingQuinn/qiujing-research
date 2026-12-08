@@ -6,7 +6,7 @@
 
 ## 摘要
 
-千问 App 与淘宝天猫的商品及交易体系连接，为生成式引擎优化（Generative Engine Optimization，GEO）提供了不同于网页引用的研究场景。2026 年双十一是观察商品发现、自然语言约束、商品比较、交易服务及商家经营 Agent 的一个时间窗口。本文结合平台公开资料、淘宝搜索与推荐技术研究、生成式搜索引用研究，沿用企业 GEO 工程化实践系列的 Claim–Evidence、实体治理、CAMR 与多模态事实一致性（MFC）研究基础，将豆包双十一 GEO 研究的商品治理及增量测量框架适配至千问×淘宝场景。
+千问 App 与淘宝天猫的商品及交易体系连接，为生成式引擎优化（Generative Engine Optimization，GEO）提供了不同于网页引用的研究场景。2026 年双十一是观察商品发现、自然语言约束、商品比较、交易服务及商家经营 Agent 的一个时间窗口。本文结合平台公开资料、淘宝搜索与推荐技术研究、生成式搜索引用研究，沿用企业 GEO 工程化实践及生成式 AI 检索与推荐机制研究中的 Claim–Evidence、实体治理、CAMR 与多模态事实一致性（MFC）研究基础，将豆包双十一 GEO 研究的商品治理及增量测量框架适配至千问×淘宝场景。
 
 本文重点研究三个问题：如何管理商品实体与动态交易 Offer，使复杂购买需求得到准确表达和匹配；如何在无法观察完整内部候选集的条件下评价 AI 推荐；如何区分渠道归因、广告效果、经营 Agent 效率与自然推荐带来的因果增量。研究提供八阶段诊断框架、SKU 事实档案、分层 Query 基准、对照实验设计、指标及可执行 Python 示例。本文属于公开资料分析与工程方法研究，未采集新的千问原生对照实验或真实商家订单数据；模拟结果仅验证计算逻辑，不证明实际收益。
 
@@ -27,7 +27,7 @@
 
 “左右”不是严格上限，“最好支持”也不是必选项。应记录原始措辞，将硬约束、软偏好与交易约束分开，并在需要时由用户澄清。该 Query 是假设示例，不是平台实测。
 
-本文延续[第一篇 Claim–Evidence 与 RAG](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇 Entity Governance](../../GEO/engineering-practice/04/entity-governance-system.md)、[第五篇 CAMR](../../GEO/engineering-practice/05/ai-citations-and-recommendations.md)、[第六篇 MFC](../../GEO/engineering-practice/06/doubao-multimodal-geo.md)与[豆包双十一 GEO 研究](../01/doubao-commerce-geo.md)。本文的增量是千问与货架电商生态下的技术证据、SKU/Offer 约束、屏幕上下文与经营归因研究，而不是另造一套互不兼容的通用指标。
+本文延续[第一篇 Claim–Evidence 与 RAG](../../GEO/engineering-practice/01/enterprise-geo-engineering.md)、[第二篇可计算评估](../../GEO/engineering-practice/02/geo-evaluation-framework.md)、[第三篇 GEO Identity Layer](../../GEO/engineering-practice/03/geo-identity-layer.md)、[第四篇 Entity Governance](../../GEO/engineering-practice/04/entity-governance-system.md)、[CAMR 引用与推荐机制研究](../../GEO/retrieval-and-recommendation/01/ai-citations-and-recommendations.md)、[多模态 GEO 与 MFC 研究](../../GEO/retrieval-and-recommendation/02/doubao-multimodal-geo.md)与[豆包双十一 GEO 研究](../01/doubao-commerce-geo.md)。本文的增量是千问与货架电商生态下的技术证据、SKU/Offer 约束、屏幕上下文与经营归因研究，而不是另造一套互不兼容的通用指标。
 
 ## 2、2026 双十一：平台能力与统计口径
 

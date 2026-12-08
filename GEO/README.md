@@ -10,7 +10,8 @@ Research on how generative engines discover, understand, cite, organize and reco
 
 | 系列 / Series | 研究范围 / Scope |
 | :--- | :--- |
-| [企业 GEO 工程化实践 / Enterprise GEO Engineering Practice](engineering-practice/README.md) | 知识工程、实体治理、信源引用、评价方法与多模态研究 / Knowledge engineering, entity governance, citations, evaluation and multimodal research |
+| [企业 GEO 工程化实践 / Enterprise GEO Engineering Practice](engineering-practice/README.md) | 知识工程、实体治理、证据管理与可复现评价 / Knowledge engineering, entity governance, evidence management and reproducible evaluation |
+| [生成式 AI 检索与推荐机制研究 / Generative AI Retrieval & Recommendation Research](retrieval-and-recommendation/README.md) | 语义检索、引用吸收、推荐机制与多模态事实一致性 / Semantic retrieval, citation absorption, recommendation mechanisms and multimodal fact consistency |
 
 ## Related Research | 关联研究
 
