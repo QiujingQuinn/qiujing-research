@@ -26,6 +26,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [企业 GEO 工程化实践（二）：如何建立可计算、可复现的 GEO 评估体系](02/geo-evaluation-framework.md) |
 | 03 | [企业 GEO 工程化实践（三）：从 Entity Resolution 到 GEO Identity Layer](03/geo-identity-layer.md) |
 | 04 | [企业 GEO 工程化实践（四）：品牌如何搭建可长期维护的 Entity Governance System](04/entity-governance-system.md) |
+| 05 | [企业 GEO 工程化实践（五）：从 Brand Story 到 Claim Matrix——品牌主张的原子化、证据映射与跨渠道治理](05/brand-story-to-claim-matrix.md) |
 
 ## English Publications
 
@@ -35,6 +36,7 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 | 02 | [Enterprise GEO Engineering Practice (II): Building a Computable and Reproducible GEO Evaluation Framework](02/geo-evaluation-framework.en.md) |
 | 03 | [Enterprise GEO Engineering Practice (III): From Entity Resolution to the GEO Identity Layer](03/geo-identity-layer.en.md) |
 | 04 | [Enterprise GEO Engineering Practice (IV): Building a Sustainable Entity Governance System for Brands](04/entity-governance-system.en.md) |
+| 05 | [Enterprise GEO Engineering Practice (V): From Brand Story to Claim Matrix — Claim Atomization, Evidence Mapping, and Cross-Channel Governance](05/brand-story-to-claim-matrix.en.md) |
 
 ---
 
