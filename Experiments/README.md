@@ -39,10 +39,10 @@ python validate_claim_matrix.py
 
 ## Evidence Categories | 证据类型
 
-- Protocol / 实验设计：待实施或待验证的研究方案。
-- Observation / 观察记录：有明确条件的观察，不等同于受控实验。
-- Simulation / 模拟：用于验证计算、代码或方法逻辑，不代表真实平台表现。
-- Empirical Study / 实证研究：依据已采集、可核验的研究样本报告结果。
+- Protocol / 实验设计：待实施或待验证的研究方案。 / A proposed research procedure awaiting execution or validation.
+- Observation / 观察记录：有明确条件的观察，不等同于受控实验。 / An observation under specified conditions, not equivalent to a controlled experiment.
+- Simulation / 模拟：用于验证计算、代码或方法逻辑，不代表真实平台表现。 / A means of checking calculations, code or methodological logic, not a measurement of real platform performance.
+- Empirical Study / 实证研究：依据已采集、可核验的研究样本报告结果。 / A study reporting findings from collected, verifiable research observations.
 - Recomputation / 复算：用同一数据和代码重新计算已报告结果。 / Recalculate reported results with the same data and code.
 - Reproduction / 按协议重做：依公开协议重新执行研究流程。 / Rerun the research workflow using the documented protocol.
 - Replication / 独立重复验证：重新采集数据，独立检验结果。 / Independently collect data and test the findings.

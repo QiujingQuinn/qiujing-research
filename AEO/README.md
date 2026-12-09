@@ -48,13 +48,13 @@ The central research objective is serviceability: making genuine enterprise know
 
 ## Research Scope | 研究范围
 
-- Personal Agents and Long-term Memory
-- Context and Task Planning
-- Connectors and Interoperability
-- Enterprise Knowledge and Capability Interfaces
-- Agentic Commerce and Fulfillment
-- Task-level Measurement and Evaluation
-- Authorization, Safety and Governance
+- 个人智能体与长期记忆 / Personal Agents and Long-term Memory
+- 上下文与任务规划 / Context and Task Planning
+- 连接器与互操作性 / Connectors and Interoperability
+- 企业知识与能力接口 / Enterprise Knowledge and Capability Interfaces
+- 智能体商业与履约 / Agentic Commerce and Fulfillment
+- 任务级测量与评价 / Task-level Measurement and Evaluation
+- 授权、安全及治理 / Authorization, Safety and Governance
 
 ## Related Research | 关联研究
 
