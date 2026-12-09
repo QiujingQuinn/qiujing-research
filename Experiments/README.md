@@ -22,6 +22,7 @@ This is an index of published experimental protocols, observations, synthetic ex
 | 小微生态能力跨账号与商家验证 / Xiaowei capability across accounts and merchants | 长期观察及待实施标准化对照方案 / Observations and proposed controlled protocol | [中文](../AEO/03/wechat-xiaowei-aeo.md) · [English](../AEO/03/wechat-xiaowei-aeo.en.md) |
 | 豆包商品推荐、交易承接与增量评估 / Doubao product recommendation, commerce enablement and incrementality | 采样方案、模拟数据及代码 / Sampling protocol, simulation and code | [中文](../Agentic-Commerce/01/doubao-commerce-geo.md) · [English](../Agentic-Commerce/01/doubao-commerce-geo.en.md) |
 | 千问商品召回、推荐与经营归因 / Qwen retrieval, recommendation and attribution | 分层 Query、对照方案与模拟数据 / Stratified queries, proposed controls and simulation | [中文](../Agentic-Commerce/02/qwen-commerce-geo.md) · [English](../Agentic-Commerce/02/qwen-commerce-geo.en.md) |
+| 企业 GEO 基线与同口径复测 / Enterprise GEO baseline and comparable retesting | Protocol：未实施，干预前计划 432 次请求；Simulation：仅虚构情景演示 / Protocol: not executed, 432 planned pre-intervention requests; Simulation: fictional scenario illustration only | [中文](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.md) · [English](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.en.md) |
 
 ## Evidence Categories | 证据类型
 
