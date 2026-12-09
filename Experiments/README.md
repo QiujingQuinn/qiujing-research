@@ -6,7 +6,7 @@
 
 This is an index of published experimental protocols, observations, synthetic examples and research code. Source articles remain authoritative. No newly collected data are released here, and public reports, simulated examples and proposed tests are not presented as completed empirical studies.
 
-## Published Research Designs | 已公开研究设计
+## Published Research Assets | 已公开研究资产
 
 | 研究 / Study | 证据与执行状态 / Evidence and execution status | 原文 / Source |
 | :--- | :--- | :--- |
@@ -14,7 +14,7 @@ This is an index of published experimental protocols, observations, synthetic ex
 | 六维评价、分层采样与人工校准 / Six-dimensional evaluation, stratified sampling and human calibration | 设计及合成算例 / Design and synthetic examples | [中文](../GEO/engineering-practice/02/geo-evaluation-framework.md) · [English](../GEO/engineering-practice/02/geo-evaluation-framework.en.md) |
 | 实体解析、身份验证及重复测试 / Entity resolution, identity verification and repeat testing | 测试设计与合成示例 / Test design and synthetic examples | [中文](../GEO/engineering-practice/03/geo-identity-layer.md) · [English](../GEO/engineering-practice/03/geo-identity-layer.en.md) |
 | 双时态关系治理 / Bitemporal relationship governance | 合成案例及代码 / Synthetic case and code | [中文](../GEO/engineering-practice/04/entity-governance-system.md) · [English](../GEO/engineering-practice/04/entity-governance-system.en.md) |
-| 主张发布门槛、联合证据与版本依赖 / Claim publication gates, joint evidence and version dependencies | Simulation：33 项合成断言实际通过；Protocol：内部及外部研究尚未实施 / Simulation: 33 executed synthetic assertions passed; Protocol: internal and external studies not yet executed | [中文](../GEO/engineering-practice/05/brand-story-to-claim-matrix.md) · [English](../GEO/engineering-practice/05/brand-story-to-claim-matrix.en.md) |
+| 主张发布门槛、联合证据与版本依赖 / Claim publication gates, joint evidence and version dependencies | Simulation：原文报告33项合成断言通过；Protocol：内部及外部研究尚未实施 / Simulation: 33 assertions reported as passed in the study; Protocol: internal and external studies not yet executed | [中文](../GEO/engineering-practice/05/brand-story-to-claim-matrix.md) · [English](../GEO/engineering-practice/05/brand-story-to-claim-matrix.en.md) |
 | 引用吸收与推荐的跨模型对照 / Cross-model comparison of citation absorption and recommendation | 待验证方案、模拟数据及代码 / Proposed protocol, simulation and code | [中文](../GEO/retrieval-and-recommendation/01/ai-citations-and-recommendations.md) · [English](../GEO/retrieval-and-recommendation/01/ai-citations-and-recommendations.en.md) |
 | 多模态、评论交互与直播状态 / Modalities, comment interaction and live status | 五组探索性实验设计与代码；未新增平台对照数据 / Five exploratory protocols and code; no new controlled platform data | [中文](../GEO/retrieval-and-recommendation/02/doubao-multimodal-geo.md) · [English](../GEO/retrieval-and-recommendation/02/doubao-multimodal-geo.en.md) |
 | 长期记忆、知识表达、商业接口及主动服务 / Memory, knowledge, commerce interfaces and proactive service | 四类待验证实验、模拟日志 / Four proposed protocols and simulated logs | [中文](../AEO/01/geo-to-aeo-personal-agents.md) · [English](../AEO/01/geo-to-aeo-personal-agents.en.md) |
@@ -24,12 +24,37 @@ This is an index of published experimental protocols, observations, synthetic ex
 | 千问商品召回、推荐与经营归因 / Qwen retrieval, recommendation and attribution | 分层 Query、对照方案与模拟数据 / Stratified queries, proposed controls and simulation | [中文](../Agentic-Commerce/02/qwen-commerce-geo.md) · [English](../Agentic-Commerce/02/qwen-commerce-geo.en.md) |
 | 企业 GEO 基线与同口径复测 / Enterprise GEO baseline and comparable retesting | Protocol：未实施，干预前计划 432 次请求；Simulation：仅虚构情景演示 / Protocol: not executed, 432 planned pre-intervention requests; Simulation: fictional scenario illustration only | [中文](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.md) · [English](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.en.md) |
 
+## Runnable Research Example | 可运行研究示例
+
+- [Python 验证程序 / Python validator](../GEO/engineering-practice/05/validate_claim_matrix.py)
+- [合成 JSON 夹具 / Synthetic JSON fixture](../GEO/engineering-practice/05/claim-matrix.synthetic.json)
+
+下载两个文件到同一目录，使用 Python 3 执行原文所列命令。 / Download both files to the same directory and execute the command documented in the study using Python 3.
+
+```bash
+python validate_claim_matrix.py
+```
+
+原文报告33项合成断言通过；这不是本次索引更新重新执行测试的结果，不是独立安装包，也不能证明外部 AI 效果。 / The study reports 33 passing synthetic assertions; this is not a new test run performed for this index, a standalone package, or proof of external AI effects.
+
 ## Evidence Categories | 证据类型
 
 - Protocol / 实验设计：待实施或待验证的研究方案。
 - Observation / 观察记录：有明确条件的观察，不等同于受控实验。
 - Simulation / 模拟：用于验证计算、代码或方法逻辑，不代表真实平台表现。
 - Empirical Study / 实证研究：依据已采集、可核验的研究样本报告结果。
-- Replication / 重复验证：在明确条件下独立重复已有实验。
+- Recomputation / 复算：用同一数据和代码重新计算已报告结果。 / Recalculate reported results with the same data and code.
+- Reproduction / 按协议重做：依公开协议重新执行研究流程。 / Rerun the research workflow using the documented protocol.
+- Replication / 独立重复验证：重新采集数据，独立检验结果。 / Independently collect data and test the findings.
+
+各类别描述证据与执行状态，并非统一可信度等级。 / These categories describe evidence and execution status, not a universal credibility ranking.
+
+## Reproducibility and Data | 复现与数据
+
+公开实证资产应说明实验协议、采集环境与时间、数据字典、失败与零结果、标注和统计口径、代码及依赖、结果、版本及许可。适用时提供 SHA-256 清单；哈希仅核验完整性。数据受限则明确外部复现限制；动态平台不保证重测获得相同回答。
+
+Published empirical assets should document the protocol, collection environment and time, data dictionary, failures and zero results, annotation and statistical rules, code and dependencies, results, versions and permissions. Provide SHA-256 manifests where applicable; hashes verify integrity only. Data restrictions limit external reproduction; evolving platforms need not return identical answers in subsequent tests.
+
+[研究伦理 / Research Ethics](../RESEARCH_ETHICS.md) · [复现与反馈 / Replication feedback](../CONTRIBUTING.md)
 
 [研究框架 / Frameworks](../Frameworks/README.md) · [研究文库 / Research Collection](../README.md) · [著作权声明 / Copyright](../COPYRIGHT.md)

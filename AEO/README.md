@@ -14,6 +14,18 @@ This series explores Agent Ecosystem Optimization (AEO), personal agents, long-t
 
 AEO is used here as a research working definition, distinct from Answer Engine Optimization, rather than an established industry standard.
 
+核心研究目标为可服务性（Serviceability）：在明确需求、授权与业务条件下，使企业真实知识、商品、服务及能力能够被智能体发现、理解、验证、选择和调用，并支持可靠任务执行。可服务性不等于推荐排名，也不能证明已完成交易。
+
+The central research objective is serviceability: making genuine enterprise knowledge, products, services and capabilities discoverable, understandable, verifiable, selectable and callable by agents under specified needs, authorization and business constraints, to support reliable task execution. Serviceability is not a recommendation rank or proof of a completed transaction.
+
+| 维度 / Dimension | Answer Engine Optimization（答案引擎优化） | Agent Ecosystem Optimization（智能体生态优化） |
+| --- | --- | --- |
+| 研究重点 / Focus | 答案中的信息发现、理解与呈现 / Discovery, understanding and presentation of information in answers | 智能体对真实能力的发现、验证、调用与履约 / Agent discovery, verification, invocation and fulfillment of real capabilities |
+| 评价对象 / Evaluation | 答案质量及可见性 / Answer quality and visibility | 任务表现、授权及可服务性 / Task performance, authorization and serviceability |
+| 术语性质 / Status | 通行用法之一 / Established usage | 本文库工作定义 / Working definition in this collection |
+
+两者研究范围可以交叉，不是互斥分类。 / Their research scopes may overlap; they are not mutually exclusive. [术语表 / Glossary](../GLOSSARY.md)
+
 ---
 
 ## 中文文章 | Chinese Publications
