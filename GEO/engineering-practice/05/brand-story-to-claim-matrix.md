@@ -367,6 +367,10 @@ python validate_claim_matrix.py
 
 [11] Google Search Central. Google’s guide to optimizing for generative AI features on Google Search. [Official documentation](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). 查阅日期：2026-12-08。
 
+## 后续开源实现（2026-12-10）
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) 已作为独立软件发布，承接本文的研究参考实现。[软件仓库](https://github.com/QiujingQuinn/claim-matrix)提供本地主张与证据治理、发布规则预检及版本依赖查询。软件验证范围、限制及独立许可见对应 Release；此更新不改变本文原有合成验证及待实施实证研究的性质。
+
 ## 关于作者
 
 秋鲸 Quinn，独立研究者，长期关注生成式人工智能、GEO、AEO、Personal Agent、Agentic Commerce 与企业品牌战略，结合技术研究与企业实践经验，持续探索智能体时代的信息分发机制、商业生态及企业智能增长路径。

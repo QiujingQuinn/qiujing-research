@@ -367,6 +367,10 @@ Qualifier-preserving atomization, joint evidence review, channel expression cont
 
 [11] Google Search Central. Google’s guide to optimizing for generative AI features on Google Search. [Official documentation](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Accessed 2026-12-08.
 
+## Subsequent open-source implementation (2026-12-10)
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) has been released as standalone software building on this study's reference implementation. The [software repository](https://github.com/QiujingQuinn/claim-matrix) provides local claim and evidence governance, publication-rule checks and version/dependency queries. See the versioned release for verification scope, limitations and separate licensing. This update does not change the original synthetic validation or the status of the proposed empirical research.
+
 ## About the author
 
 秋鲸 Quinn is an independent researcher focused on generative AI, GEO, AEO, Personal Agents, Agentic Commerce, and enterprise brand strategy. Combining technical research with enterprise practice, Quinn explores information distribution, commercial ecosystems, and intelligent growth in the agent era.

@@ -55,6 +55,16 @@ Research assets link to their source articles to avoid duplicate versions. Exper
 
 These files accompany a research study; they are not a standalone software distribution and do not demonstrate real business outcomes. See the copyright notice for usage rights.
 
+### Open-source Software | 开源软件
+
+| Software / 软件 | Release / 版本 | Scope / 功能 |
+| --- | --- | --- |
+| [Claim Matrix](https://github.com/QiujingQuinn/claim-matrix) | [v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) · 2026-12-10 | 本地主张与证据治理、发布规则预检、版本与依赖查询 / Local claim and evidence governance, publication-rule checks, versioning and dependency queries |
+
+独立软件承接[企业 GEO 工程化实践（五）](GEO/engineering-practice/05/brand-story-to-claim-matrix.md)，软件许可与研究文库著作权声明分别适用。正式支持范围及验证结果以对应 Release 为准；合成测试不证明真实业务效果或 GEO 增量。
+
+The standalone software builds on [Enterprise GEO Engineering Practice (V)](GEO/engineering-practice/05/brand-story-to-claim-matrix.en.md). Software licensing is separate from the research collection's copyright terms. See the versioned release for verified environments and limitations; synthetic tests do not establish real-world outcomes or GEO uplift.
+
 ## Research Areas | 研究领域
 
 | 研究领域 | Research Area |

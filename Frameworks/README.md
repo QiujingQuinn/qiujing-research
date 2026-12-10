@@ -31,3 +31,9 @@ Validation status reflects evidence reported in the original studies, not indepe
 [Claim Matrix 验证程序 / Validator](../GEO/engineering-practice/05/validate_claim_matrix.py) · [合成夹具 / Synthetic fixture](../GEO/engineering-practice/05/claim-matrix.synthetic.json)。程序演示确定性规则，不自动判定自然语言真实性或证据充分性。 / The script demonstrates deterministic rules; it does not automatically establish natural-language truth or evidential sufficiency.
 
 [术语表 / Glossary](../GLOSSARY.md) · [实验研究 / Experiments](../Experiments/README.md) · [研究文库 / Research Collection](../README.md) · [著作权声明 / Copyright](../COPYRIGHT.md)
+
+### Standalone implementation | 独立软件实现
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0)（2026-12-10）为上述研究参考架构的独立软件实现；[软件仓库](https://github.com/QiujingQuinn/claim-matrix)。软件验证与原研究合成验证分别记录，不代表真实业务实证已完成。
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) (2026-12-10) is a standalone software implementation of the research reference architecture; [repository](https://github.com/QiujingQuinn/claim-matrix). Software qualification is distinct from the original synthetic validation and does not establish empirical business outcomes.

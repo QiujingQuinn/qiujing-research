@@ -40,6 +40,12 @@ It focuses on maintainable, verifiable, computable, and reproducible GEO enginee
 
 ---
 
+## Open-source Implementation | 开源实现
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0)（2026-12-10）：第05篇研究的独立本地主张与证据治理工具；[软件仓库](https://github.com/QiujingQuinn/claim-matrix)。验证范围及授权以软件发布说明为准，不代表真实业务效果已获实证。
+
+[Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) (2026-12-10): a standalone local claim and evidence governance toolkit derived from study 05; [software repository](https://github.com/QiujingQuinn/claim-matrix). See the release for validation scope and licensing. It is not evidence of real-world effectiveness.
+
 ## Research Scope | 研究范围
 
 - Generative AI Search and Retrieval
