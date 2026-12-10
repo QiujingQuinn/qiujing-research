@@ -24,16 +24,16 @@ Validation status reflects evidence reported in the original studies, not indepe
 | ECT | 研究模型 / Research model | 生态能力转化 / Ecosystem capability transformation | 探索性研究，待完整统计验证 / Exploratory; formal statistical validation pending | [中文](../AEO/03/wechat-xiaowei-aeo.md) · [English](../AEO/03/wechat-xiaowei-aeo.en.md) |
 | 八阶段商家侧 GEO 诊断框架 / Eight-stage merchant-side GEO diagnostic framework | 工程诊断框架 / Engineering diagnostic framework | 商品治理、推荐与增量 / Product governance, recommendation and incrementality | 未新增真实商家对照数据 / No new controlled merchant data | [中文](../Agentic-Commerce/01/doubao-commerce-geo.md) · [English](../Agentic-Commerce/01/doubao-commerce-geo.en.md) |
 | 八阶段框架的千问适配 / Qwen adaptation of the eight-stage framework | 框架应用 / Framework application | 商品语义召回、交易约束及归因 / Semantic retrieval, commerce constraints and attribution | 未新增原生对照实验 / No new native controlled experiment | [中文](../Agentic-Commerce/02/qwen-commerce-geo.md) · [English](../Agentic-Commerce/02/qwen-commerce-geo.en.md) |
-| 企业 GEO 基线诊断 / Enterprise GEO baseline diagnosis | 既有框架的实施层综合应用 / Implementation-level synthesis and application | 知识、内容、技术及监测缺口定位与风险优先修复 / Gap diagnosis across knowledge, content, technical conditions and monitoring; risk-based remediation | 工程方法综合；作者报告三家企业跨行业落地实践，其中健康管理企业实施可行性已确认；原始数据未公开；外部效果待验证 / Engineering-method synthesis; author-reported cross-industry implementation in three enterprises, with feasibility confirmed by the author in health management; underlying data undisclosed; external effects pending validation | [中文](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.md) · [English](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.en.md) |
+| 企业 GEO 基线诊断 / Enterprise GEO baseline diagnosis | 既有框架的实施层综合应用 / Implementation-level synthesis and application | 知识、内容、技术及监测缺口定位与风险优先修复 / Gap diagnosis across knowledge, content, technical conditions and monitoring; risk-based remediation | 工程方法综合；作者报告不同业务环境中的实施观察，部分实践的实施可行性由作者确认；原始数据未公开；外部效果待验证 / Engineering-method synthesis; author-reported implementation observations in different business environments, with feasibility confirmed by the author for part of this experience; underlying data undisclosed; external effects pending validation | [中文](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.md) · [English](../GEO/enterprise-execution/01/enterprise-geo-baseline-diagnosis.en.md) |
 
 ## Research Implementation | 研究实现
 
 [Claim Matrix 验证程序 / Validator](../GEO/engineering-practice/05/validate_claim_matrix.py) · [合成夹具 / Synthetic fixture](../GEO/engineering-practice/05/claim-matrix.synthetic.json)。程序演示确定性规则，不自动判定自然语言真实性或证据充分性。 / The script demonstrates deterministic rules; it does not automatically establish natural-language truth or evidential sufficiency.
-
-[术语表 / Glossary](../GLOSSARY.md) · [实验研究 / Experiments](../Experiments/README.md) · [研究文库 / Research Collection](../README.md) · [著作权声明 / Copyright](../COPYRIGHT.md)
 
 ### Standalone implementation | 独立软件实现
 
 [Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0)（2026-12-10）为上述研究参考架构的独立软件实现；[软件仓库](https://github.com/QiujingQuinn/claim-matrix)。软件验证与原研究合成验证分别记录，不代表真实业务实证已完成。
 
 [Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) (2026-12-10) is a standalone software implementation of the research reference architecture; [repository](https://github.com/QiujingQuinn/claim-matrix). Software qualification is distinct from the original synthetic validation and does not establish empirical business outcomes.
+
+[术语表 / Glossary](../GLOSSARY.md) · [实验研究 / Experiments](../Experiments/README.md) · [研究文库 / Research Collection](../README.md) · [著作权声明 / Copyright](../COPYRIGHT.md)

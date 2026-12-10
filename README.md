@@ -55,7 +55,7 @@ Research assets link to their source articles to avoid duplicate versions. Exper
 
 These files accompany a research study; they are not a standalone software distribution and do not demonstrate real business outcomes. See the copyright notice for usage rights.
 
-### Open-source Software | 开源软件
+## Open-source Software | 开源软件
 
 | Software / 软件 | Release / 版本 | Scope / 功能 |
 | --- | --- | --- |

@@ -37,6 +37,14 @@ python validate_claim_matrix.py
 
 原文报告33项合成断言通过；这不是本次索引更新重新执行测试的结果，不是独立安装包，也不能证明外部 AI 效果。 / The study reports 33 passing synthetic assertions; this is not a new test run performed for this index, a standalone package, or proof of external AI effects.
 
+## Software Qualification | 软件工程验证
+
+| Software / 软件 | Verification / 验证 | Reproduction / 复现 |
+| --- | --- | --- |
+| [Claim Matrix v0.1.0](https://github.com/QiujingQuinn/claim-matrix/releases/tag/v0.1.0) | 6 组跨平台构建与安装验收，每组 152 项自动化测试及 33 项原始合成断言通过；维护者报告 Windows 五项界面操作通过 / Six platform build and install jobs, each passing 152 automated tests and 33 original synthetic assertions; five Windows UI checks reported by the maintainer | [CI run 4](https://github.com/QiujingQuinn/claim-matrix/actions/runs/48489599622) · [固定源码 / Tagged source](https://github.com/QiujingQuinn/claim-matrix/tree/v0.1.0) |
+
+固定提交 / Source commit: `07869824438639e75db5d5c403f1f49295019a53`. 已验证 Linux Python 3.11.18、3.12.16、3.13.18、3.14.11，以及 Windows/macOS 3.14.11。其他 Windows/macOS 组合尚未验证。软件测试验证规定行为，不能证明真实业务效果、外部 GEO 增量或证据真实性。/ Verified Linux Python 3.11.18, 3.12.16, 3.13.18 and 3.14.11, and Windows/macOS 3.14.11. Other Windows/macOS combinations remain unverified. Software qualification verifies specified behavior, not real-world business outcomes, external GEO uplift, or evidence authenticity.
+
 ## Evidence Categories | 证据类型
 
 - Protocol / 实验设计：待实施或待验证的研究方案。 / A proposed research procedure awaiting execution or validation.
