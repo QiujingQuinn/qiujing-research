@@ -50,6 +50,7 @@ Research assets link to their source articles to avoid duplicate versions. Exper
 ### Research Code | 研究代码
 
 - [Claim Matrix Python 验证程序 / Python validator](GEO/engineering-practice/05/validate_claim_matrix.py) · [合成数据 / Synthetic fixture](GEO/engineering-practice/05/claim-matrix.synthetic.json) · [研究原文 / Study](GEO/engineering-practice/05/brand-story-to-claim-matrix.md)
+- [GEO 研究数据契约与复算校验器 / GEO research data contract and recomputation validator](GEO/engineering-practice/06/repro/README.md) · [研究原文 / Study](GEO/engineering-practice/06/research-data-contract.md) · [English](GEO/engineering-practice/06/research-data-contract.en.md) — 合成参考实现，非真实数据集或独立软件 / Synthetic reference implementation, not an empirical dataset or standalone software.
 
 上述文件为研究配套验证资产，不是独立发行的软件包，也不能证明真实业务效果。使用权限见著作权声明。
 

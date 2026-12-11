@@ -1,0 +1,1 @@
+The response names an ambiguous lamp model.

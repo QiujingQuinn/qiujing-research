@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "data_version": "1.0.0",
+  "study_id": "synthetic-geo-contract",
+  "protocol_version": "1.0.0",
+  "analysis_version": "1.0.0",
+  "evidence_kind": "synthetic",
+  "disclosure_scope": "synthetic",
+  "license_note": "Original fictional fixture; repository copyright applies. No external platform output.",
+  "window_start": "2026-12-01T00:00:00Z",
+  "window_end": "2026-12-02T00:00:00Z",
+  "queries": [
+    {
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "query_text": "Which fictional desk lamp has a two-year warranty?",
+      "intent": "warranty comparison",
+      "target_entity_id": "LAMP-A",
+      "language": "en"
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "C1",
+      "platform": "Fictional engine",
+      "model_or_mode": "demo",
+      "platform_version": null,
+      "region": "synthetic",
+      "language": "en",
+      "account_alias": "A1",
+      "session_state": "new",
+      "memory_state": "not_applicable",
+      "authorization_state": "not_applicable",
+      "interface": "synthetic",
+      "configuration_note": "No model executed; fixture only."
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "S1",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 1,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S2",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 2,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S3",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 3,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S4",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 4,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S5",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 5,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S6",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 6,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S7",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 7,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    },
+    {
+      "slot_id": "S8",
+      "query_id": "Q1",
+      "query_version": "1.0.0",
+      "condition_id": "C1",
+      "replicate_id": 8,
+      "gold_snapshot_ids": [
+        "G1"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "R1",
+      "slot_id": "S1",
+      "run_status": "success",
+      "timestamp": "2026-12-01T00:01:00Z",
+      "raw_path": "raw/run-1.txt",
+      "failure_reason": null
+    },
+    {
+      "run_id": "R2",
+      "slot_id": "S2",
+      "run_status": "success",
+      "timestamp": "2026-12-01T00:02:00Z",
+      "raw_path": "raw/run-2.txt",
+      "failure_reason": null
+    },
+    {
+      "run_id": "R3",
+      "slot_id": "S3",
+      "run_status": "success",
+      "timestamp": "2026-12-01T00:03:00Z",
+      "raw_path": "raw/run-3.txt",
+      "failure_reason": null
+    },
+    {
+      "run_id": "R4",
+      "slot_id": "S4",
+      "run_status": "success",
+      "timestamp": "2026-12-01T00:04:00Z",
+      "raw_path": "raw/run-4.txt",
+      "failure_reason": null
+    },
+    {
+      "run_id": "R5",
+      "slot_id": "S5",
+      "run_status": "zero_result",
+      "timestamp": "2026-12-01T00:05:00Z",
+      "raw_path": "raw/run-5.txt",
+      "failure_reason": "No result displayed"
+    },
+    {
+      "run_id": "R6",
+      "slot_id": "S6",
+      "run_status": "refusal",
+      "timestamp": "2026-12-01T00:06:00Z",
+      "raw_path": "raw/run-6.txt",
+      "failure_reason": "Refusal displayed"
+    },
+    {
+      "run_id": "R7",
+      "slot_id": "S7",
+      "run_status": "timeout",
+      "timestamp": "2026-12-01T00:07:00Z",
+      "raw_path": null,
+      "failure_reason": "Deadline elapsed"
+    },
+    {
+      "run_id": "R8",
+      "slot_id": "S8",
+      "run_status": "not_run",
+      "timestamp": null,
+      "raw_path": null,
+      "failure_reason": "Not attempted within the window"
+    }
+  ],
+  "gold_snapshots": [
+    {
+      "gold_snapshot_id": "G1",
+      "claim_id": "CL1",
+      "claim_version": "1.0.0",
+      "entity_id": "LAMP-A",
+      "predicate": "warranty",
+      "value": "2 years",
+      "qualifiers": "fictional market only",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_to": null
+    }
+  ],
+  "sources": [
+    {
+      "evidence_id": "E1",
+      "evidence_version": "1.0.0",
+      "source_url": "https://example.invalid/warranty",
+      "retrieved_at": "2026-12-01T00:00:00Z",
+      "locator": "line 1",
+      "origin_group": "O1",
+      "access_scope": "synthetic",
+      "raw_path": "raw/evidence-1.txt",
+      "disclosure_scope": "synthetic",
+      "license_note": "Original fictional text; repository copyright applies.",
+      "source_type": "fictional warranty policy"
+    }
+  ],
+  "citations": [
+    {
+      "citation_id": "CIT1",
+      "run_id": "R1",
+      "displayed_url": "https://example.invalid/warranty",
+      "evidence_id": "E1",
+      "evidence_version": "1.0.0"
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "A1",
+      "run_id": "R1",
+      "annotation_version": "1.0.0",
+      "annotator_alias": "fixture-author",
+      "mention": "yes",
+      "reason": "Explicit entity"
+    },
+    {
+      "annotation_id": "A2",
+      "run_id": "R2",
+      "annotation_version": "1.0.0",
+      "annotator_alias": "fixture-author",
+      "mention": "yes",
+      "reason": "Explicit entity"
+    },
+    {
+      "annotation_id": "A3",
+      "run_id": "R3",
+      "annotation_version": "1.0.0",
+      "annotator_alias": "fixture-author",
+      "mention": "no",
+      "reason": "Different entity"
+    },
+    {
+      "annotation_id": "A4",
+      "run_id": "R4",
+      "annotation_version": "1.0.0",
+      "annotator_alias": "fixture-author",
+      "mention": "unknown",
+      "reason": "Ambiguous identity"
+    }
+  ],
+  "claim_evidence_links": [
+    {
+      "link_id": "L1",
+      "run_id": "R1",
+      "citation_id": "CIT1",
+      "gold_snapshot_id": "G1",
+      "answer_claim_text": "Fictional LAMP-A has a two-year warranty.",
+      "evidence_id": "E1",
+      "evidence_version": "1.0.0",
+      "annotation_version": "1.0.0",
+      "annotator_alias": "fixture-author",
+      "relation_label": "partially_supports",
+      "reason": "Answer omits fictional-market qualifier; relation is a deliberately conservative synthetic label."
+    }
+  ],
+  "annotation_version": "1.0.0"
+}
