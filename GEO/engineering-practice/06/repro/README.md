@@ -6,7 +6,7 @@ This is a small, offline research artifact accompanying [the study](../research-
 
 ## Recompute / 复算
 
-Python 3.13.5 on Linux was used for the local verification; Other Python and OS combinations have not been verified. Work in a trusted local directory. The exact installed dependency versions are recorded in `requirements.txt` (version pins, not a hash-locked supply-chain attestation). In a clean environment with package access:
+Python 3.13.5 on Linux was used for the local verification; other Python and OS combinations have not been verified. Work in a trusted local directory. The exact installed dependency versions are recorded in `requirements.txt` (version pins, not a hash-locked supply-chain attestation). In a clean environment with package access:
 
 ```bash
 python -m venv .venv
