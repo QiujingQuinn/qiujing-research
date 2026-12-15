@@ -15,12 +15,14 @@ This series studies how enterprises implement GEO knowledge and evidence governa
 | 编号 | 文章标题 |
 | --- | --- |
 | 01 | [企业 GEO 落地执行：基线诊断——从知识、内容、技术到可复测的监测基线](01/enterprise-geo-baseline-diagnosis.md) |
+| 02 | [企业 GEO 落地执行：真实用户意图识别与可复测 Query 集构建](02/enterprise-geo-intent-and-repeatable-query-set.md) |
 
 ## English Publications
 
 | No. | Article |
 | --- | --- |
 | 01 | [Enterprise GEO Execution: Baseline Diagnosis — From Knowledge, Content, and Technical Accessibility to Repeatable Monitoring](01/enterprise-geo-baseline-diagnosis.en.md) |
+| 02 | [Enterprise GEO Execution: Real-World User Intent Identification and Repeatable Query Set Construction](02/enterprise-geo-intent-and-repeatable-query-set.en.md) |
 
 ## Related Research | 关联研究
 
