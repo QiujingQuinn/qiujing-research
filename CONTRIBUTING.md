@@ -11,6 +11,7 @@ Evidence-based feedback on published articles, frameworks, protocols and researc
 | 事实、引用及术语纠错 / Factual, citation and terminology corrections | 文章链接、具体位置、版本或提交、问题、证据及建议 / Article URL, location, version or commit, problem, evidence and proposed correction |
 | 代码问题 / Code issue | 运行环境、复现步骤、最小合法样例、预期与实际结果 / Environment, reproduction steps, minimal lawful example, expected and actual results |
 | 实验复算或复现 / Recomputation or replication | 协议、数据来源、采集时间、条件、结果、与原方案差异及限制 / Protocol, provenance, time, conditions, results, deviations and limitations |
+| 研究问题与证据建议 / Research questions and evidence suggestions | 提供明确研究问题、原始来源、证据定位、反例或可行性说明；建议经评估后决定是否纳入研究，不承诺立项或发表。 / Provide a clear research question, primary sources, evidence locators, counterexamples or feasibility notes; suggestions are evaluated without any promise of adoption or publication. |
 | 实质贡献 / Substantive contribution | 先讨论适用范围，确认授权、署名及是否涉及第三方权利 / Discuss scope first and confirm permission, attribution and third-party rights |
 
 非敏感问题可通过 [Issues](https://github.com/QiujingQuinn/qiujing-research/issues) 提交。讨论或 PR 不代表自动接受；仅提交有权提供的材料。

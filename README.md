@@ -1,14 +1,14 @@
 # 秋鲸研究文库 | Qiujing Research
 
-**Generative AI · GEO · AEO · Agentic Commerce · Brand Strategy**
+**Generative AI · GEO · AEO · Agentic Commerce · Intelligent Business · Intelligent Living**
 
-生成式人工智能、智能体生态与品牌智能增长研究
+面向未来智能生活与智能商业生态的生成式 AI、智能体与品牌智能增长研究
 
 ## About | 关于文库
 
-秋鲸研究文库由秋鲸（Quinn）持续维护，收录个人原创研究文章、技术机制分析、产业观察、专题研究报告及公开研究框架与实验设计索引，关注人工智能如何重构信息发现、品牌认知、商业决策与交易体系。
+秋鲸研究文库由秋鲸（Quinn）持续维护，收录个人原创研究文章、技术机制分析、产业观察、专题研究报告及公开研究框架与实验设计索引，关注人工智能如何重构信息发现、品牌认知、商业决策、交易体系及软硬件生态。
 
-Qiujing Research is a public research collection maintained by Quinn. It brings together original research articles, technical analyses, industry observations, research reports, and indexes of published research frameworks and experimental designs on how AI reshapes information discovery, brand perception, commercial decisions, and transactions.
+Qiujing Research is a public research collection maintained by Quinn. It brings together original research articles, technical analyses, industry observations, research reports, and indexes of published research frameworks and experimental designs on how AI reshapes information discovery, brand perception, commercial decisions, transactions, and software–hardware ecosystems.
 
 研究方向同时关注可运行研究代码、实证验证、学术复现、开放研究资产与可信治理。研究脚本与独立软件、实验方案与已完成实验、模拟与真实数据分别标注。索引仅列已实际发布的成果及其验证状态。
 
@@ -74,7 +74,13 @@ The standalone software builds on [Enterprise GEO Engineering Practice (V)](GEO/
 | 智能体生态优化、个人智能体与长期记忆 | Agent Ecosystem Optimization (AEO), personal agents and long-term memory |
 | AI 购物与智能体商业 | AI shopping and Agentic Commerce |
 | 品牌战略与智能增长 | Brand Strategy and Intelligent Growth |
+| 智能商业与产业战略：产业结构、企业经营与服务网络 | Intelligent Business and Industry Strategy: industry structure, business operations and service networks |
+| 智能生活与软硬件生态：用户需求、设备生态与跨设备任务 | Intelligent Living and Software–Hardware Ecosystems: user needs, device ecosystems and cross-device tasks |
 | 全球 AI 产业与平台生态 | Global AI Industry and Ecosystems |
+
+智能商业与产业战略、智能生活与软硬件生态为扩展研究方向；其系列索引仅在首篇成果正式发表后启用。
+
+Intelligent Business and Industry Strategy and Intelligent Living and Software–Hardware Ecosystems are expanded research areas; their series indexes will be activated only when their first studies are published.
 
 **术语说明 / Terminology Note**
 
@@ -83,6 +89,10 @@ AEO 在本文库中指 Agent Ecosystem Optimization（智能体生态优化）�
 AEO is used in this collection as a research working definition for Agent Ecosystem Optimization, distinct from Answer Engine Optimization, rather than an established industry standard.
 
 ## Research Principles | 研究原则
+
+工程与实证研究重视前置依赖、实际测试、可复算和验证；产业前沿与战略研究以独立研究问题、原始证据及反例分析为基础。桌面研究不必强制实验，但不得将推论、预测或第三方观察描述为作者实测。
+
+Engineering and empirical research emphasizes prerequisites, actual testing, recomputation and validation. Frontier and strategic research is guided by independent research questions, primary evidence and counterexamples. Desk research need not include experiments, but inferences, forecasts and third-party observations must not be presented as the author's own tests.
 
 - 区分公开事实、实验观察、研究假设与作者观点。 / Distinguish public facts, experimental observations, research hypotheses, and author interpretations.
 - 区分正式上线、测试阶段与尚未验证的平台能力。 / Distinguish launched, experimental, and unverified platform capabilities.
@@ -118,7 +128,7 @@ This metadata describes the research collection, not the citation information of
 
 ## Author | 作者
 
-秋鲸 Quinn — 生成式 AI 与智能商业研究者 / Generative AI and agentic business researcher.
+秋鲸 Quinn — 人工智能研究者：智能商业与智能生活 / AI researcher focusing on intelligent business and intelligent living.
 
 [GitHub](https://github.com/QiujingQuinn) · [CSDN](https://blog.csdn.net/2601_96291720)
 
