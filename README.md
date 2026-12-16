@@ -25,6 +25,7 @@ Published research is organized by its primary research question and available i
 | [GEO / 生成式引擎优化](GEO/README.md) | 信息检索、知识工程、信源引用、实体治理、多模态检索及评估 / Retrieval, knowledge engineering, citations, entity governance, multimodal retrieval and evaluation |
 | [AEO / 智能体生态优化](AEO/README.md) | 个人智能体、长期记忆、连接器、能力调用与企业生态适配 / Personal agents, memory, connectors, capability invocation and enterprise adaptation |
 | [Agentic Commerce / AI 购物与智能体商业](Agentic-Commerce/README.md) | 商品发现、商业推荐、交易承接与增量评价 / Product discovery, commercial recommendations, commerce enablement and incrementality |
+| [Intelligent Business / 智能商业与产业战略](Intelligent-Business/README.md) | 产业结构、商业权力配置、企业经营与服务网络 / Industry structure, allocation of commercial power, business operations and service networks |
 
 ### Research Series | 研究系列
 
@@ -35,6 +36,7 @@ Published research is organized by its primary research question and available i
 | [企业 GEO 落地执行 / Enterprise GEO Execution](GEO/enterprise-execution/README.md) | 基线诊断、技术可达性与实施 / Baseline diagnosis, technical accessibility and implementation |
 | [智能体生态优化 / AEO](AEO/README.md) | 个人智能体、长期记忆与任务可服务性 / Personal agents, memory and task serviceability |
 | [AI 购物与智能体商业 / Agentic Commerce](Agentic-Commerce/README.md) | 商品发现、交易承接与归因 / Product discovery, commerce enablement and attribution |
+| [智能商业与产业战略 / Intelligent Business and Industry Strategy](Intelligent-Business/README.md) | 商业控制点、产业竞争及企业战略 / Commercial control points, industry competition and enterprise strategy |
 
 ## Research Assets | 研究资产
 
@@ -78,9 +80,9 @@ The standalone software builds on [Enterprise GEO Engineering Practice (V)](GEO/
 | 智能生活与软硬件生态：用户需求、设备生态与跨设备任务 | Intelligent Living and Software–Hardware Ecosystems: user needs, device ecosystems and cross-device tasks |
 | 全球 AI 产业与平台生态 | Global AI Industry and Ecosystems |
 
-智能商业与产业战略、智能生活与软硬件生态为扩展研究方向；其系列索引仅在首篇成果正式发表后启用。
+智能商业与产业战略系列索引已启用；智能生活与软硬件生态系列索引将在首篇成果正式发表后启用。
 
-Intelligent Business and Industry Strategy and Intelligent Living and Software–Hardware Ecosystems are expanded research areas; their series indexes will be activated only when their first studies are published.
+The Intelligent Business and Industry Strategy series index is active; the Intelligent Living and Software–Hardware Ecosystems series index will be activated when its first study is published.
 
 **术语说明 / Terminology Note**
 
